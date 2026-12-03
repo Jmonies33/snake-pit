@@ -825,6 +825,142 @@
       "pos": "WR",
       "amount": 1.55,
       "dropped": "Michael Mayer"
+    },
+    {
+      "week": 13,
+      "team": "TEAM NATRON",
+      "player": "Jaylen Warren",
+      "pos": "RB",
+      "amount": 125.0,
+      "dropped": "Alvin Kamara"
+    },
+    {
+      "week": 13,
+      "team": "Bitch Mittens",
+      "player": "Jordan Addison",
+      "pos": "WR",
+      "amount": 17.89,
+      "dropped": "Tucker Kraft"
+    },
+    {
+      "week": 13,
+      "team": "TEAM NATRON",
+      "player": "Justin Tucker",
+      "pos": "K",
+      "amount": 5.0,
+      "dropped": "Harrison Butker"
+    },
+    {
+      "week": 13,
+      "team": "Raiders of the Lost Title",
+      "player": "Joe Milton III",
+      "pos": "QB",
+      "amount": 61.45,
+      "dropped": "Deshaun Watson"
+    },
+    {
+      "week": 13,
+      "team": "Two T's Matt",
+      "player": "Emeka Egbuka",
+      "pos": "WR",
+      "amount": 7.32,
+      "dropped": "Garrett Wilson"
+    },
+    {
+      "week": 13,
+      "team": "Bitch Mittens",
+      "player": "Jordan Mason",
+      "pos": "RB",
+      "amount": 23.78,
+      "dropped": "David Montgomery"
+    },
+    {
+      "week": 13,
+      "team": "ELEVE11s",
+      "player": "Josh Cameron",
+      "pos": "WR",
+      "amount": 13.4,
+      "dropped": "Tre Tucker"
+    },
+    {
+      "week": 13,
+      "team": "ELEVE11s",
+      "player": "Cincinnati Bengals",
+      "pos": "DST",
+      "amount": 1.01,
+      "dropped": "New York Jets"
+    },
+    {
+      "week": 13,
+      "team": "Raiders of the Lost Title",
+      "player": "Philadelphia Eagles",
+      "pos": "DST",
+      "amount": 2.03,
+      "dropped": "Washington Commanders"
+    },
+    {
+      "week": 13,
+      "team": "Can't stanzus",
+      "player": "Detroit Lions",
+      "pos": "DST",
+      "amount": 1.75,
+      "dropped": "New York Giants"
+    },
+    {
+      "week": 13,
+      "team": "Raiders of the Lost Title",
+      "player": "Carnell Tate",
+      "pos": "WR",
+      "amount": 36.03,
+      "dropped": "Chig Okonkwo"
+    },
+    {
+      "week": 13,
+      "team": "Can't stanzus",
+      "player": "Josh Jacobs",
+      "pos": "RB",
+      "amount": 75.5,
+      "dropped": "Bhayshul Tuten"
+    },
+    {
+      "week": 13,
+      "team": "Raiders of the Lost Title",
+      "player": "Joey Slye",
+      "pos": "K",
+      "amount": 1.03,
+      "dropped": "Jason Sanders"
+    },
+    {
+      "week": 13,
+      "team": "BOSSMAN",
+      "player": "Cooper Kupp",
+      "pos": "WR",
+      "amount": 3.55,
+      "dropped": "Mike Gesicki"
+    },
+    {
+      "week": 13,
+      "team": "BOSSMAN",
+      "player": "Jerry Jeudy",
+      "pos": "WR",
+      "amount": 1.45,
+      "dropped": "Caleb Douglas"
+    },
+    {
+      "week": 13,
+      "team": "BOSSMAN",
+      "player": "Jason Myers",
+      "pos": "K",
+      "amount": 2.55,
+      "dropped": "Daniel Carlson"
+    },
+    {
+      "week": 13,
+      "team": "Two T's Matt",
+      "player": "Sam Roush",
+      "pos": "TE",
+      "amount": 6.21,
+      "dropped": "Colston Loveland"
     }
   ]
 }
