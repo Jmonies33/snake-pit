@@ -39,14 +39,14 @@ AVG ROSTER
 12.9
 Players per team
 AVG PROJ
-152.31
+152.48
 Starting lineup
 Bitch Mittens
 Mat Karr 0-0
 Capsule
 Email
 Trade
-164.90
+166.01
 PROJ LINEUP
 14
 STARTERS
@@ -59,7 +59,7 @@ Matthew Stafford
 LAR
 Bye 11
 KC
-	Starter	-	Thu 7:15pm CT	22.30
+	Starter	-	Thu 7:15pm CT	22.50
 
 QB
 Caleb Williams
@@ -73,7 +73,7 @@ Blake Corum
 LAR
 Bye 11
 KC
-	Starter	-	Thu 7:15pm CT	14.36
+	Starter	-	Thu 7:15pm CT	15.24
 
 RB
 Derrick Henry
@@ -150,13 +150,13 @@ Los Angeles Rams
 LAR
 Bye 11
 KC
-	Starter	-	Thu 7:15pm CT	4.14
+	Starter	-	Thu 7:15pm CT	4.17
 BOSSMAN
 David Garvey 0-0
 Capsule
 Email
 Trade
-161.53
+161.56
 PROJ LINEUP
 14
 STARTERS
@@ -218,7 +218,7 @@ Jakobi Meyers
 JAX
 Bye 7
 @CHI
-	Starter	Q	Sun 12:00pm CT	11.88
+	Starter	Q	Sun 12:00pm CT	11.91
 
 WR
 Jameson Williams
@@ -265,7 +265,7 @@ Can't stanzus
 Andy Midkiff 0-0
 Capsule
 Trade
-179.77
+177.67
 PROJ LINEUP
 14
 STARTERS
@@ -299,14 +299,14 @@ Bijan Robinson
 ATL
 Bye 11
 DET
-	Starter	-	Sun 12:00pm CT	23.28
+	Starter	-	Sun 12:00pm CT	23.40
 
 RB
 Bhayshul Tuten
 JAX
 Bye 7
 @CHI
-	Starter	Q	Sun 12:00pm CT	13.66
+	Starter	Q	Sun 12:00pm CT	13.24
 
 WR
 Drake London
@@ -320,21 +320,21 @@ Malik Nabers
 NYG
 Bye 8
 SF
-	Starter	Q	Sun 12:00pm CT	16.54
+	Starter	Q	Sun 12:00pm CT	15.16
 
 WR
 Jordyn Tyson
 NO
 Bye 8
 GB
-	Starter	-	Sun 12:00pm CT	9.24
+	Starter	-	Sun 12:00pm CT	9.22
 
 WR
 Parker Washington
 JAX
 Bye 7
 @CHI
-	Starter	Q	Sun 12:00pm CT	6.65
+	Starter	Q	Sun 12:00pm CT	6.28
 
 TE
 Brock Bowers
@@ -355,7 +355,7 @@ Cairo Santos
 CHI
 Bye 10
 JAX
-	Starter	-	Sun 12:00pm CT	7.74
+	Starter	-	Sun 12:00pm CT	7.71
 
 D/ST
 New York Giants
@@ -374,7 +374,7 @@ Ceedeez Nutz
 Dylan 0-0
 Capsule
 Trade
-167.73
+167.64
 PROJ LINEUP
 14
 STARTERS
@@ -429,7 +429,7 @@ Ja'Marr Chase
 CIN
 Bye 6
 @CLE
-	Starter	-	Sun 12:00pm CT	19.07
+	Starter	-	Sun 12:00pm CT	19.04
 
 WR
 Josh Downs
@@ -464,7 +464,7 @@ Drew Stevens
 WAS
 Bye 7
 @TEN
-	Starter	-	Sun 12:00pm CT	8.47
+	Starter	-	Sun 12:00pm CT	8.41
 
 D/ST
 Las Vegas Raiders
@@ -484,7 +484,7 @@ jason twede 0-0
 Capsule
 Email
 Trade
-182.79
+183.36
 PROJ LINEUP
 14
 STARTERS
@@ -504,7 +504,7 @@ C.J. Stroud
 HOU
 Bye 8
 @PIT
-	Starter	P	Sun 7:20pm CT	25.50
+	Starter	P	Sun 7:20pm CT	25.40
 
 RB
 Saquon Barkley
@@ -532,14 +532,14 @@ Nico Collins
 HOU
 Bye 8
 @PIT
-	Starter	-	Sun 7:20pm CT	14.48
+	Starter	-	Sun 7:20pm CT	14.51
 
 WR
 KC Concepcion
 CLE
 Bye 11
 CIN
-	Starter	Q	Sun 12:00pm CT	9.84
+	Starter	Q	Sun 12:00pm CT	10.48
 
 WR
 Zay Flowers
@@ -604,7 +604,7 @@ ELEVE11s
 Jason Lucas 0-0
 Capsule
 Trade
-144.09
+146.24
 PROJ LINEUP
 14
 STARTERS
@@ -638,42 +638,42 @@ Bucky Irving
 TB
 Bye 10
 LAC
-	Starter	-	Sun 12:00pm CT	23.30
+	Starter	-	Sun 12:00pm CT	23.36
 
 RB
 Chris Rodriguez Jr.
 JAX
 Bye 7
 @CHI
-	Starter	-	Sun 12:00pm CT	10.18
+	Starter	-	Sun 12:00pm CT	12.30
 
 WR
 Luther Burden III
 CHI
 Bye 10
 JAX
-	Starter	-	Sun 12:00pm CT	14.04
+	Starter	-	Sun 12:00pm CT	13.90
 
 WR
 Ryan Flournoy
 DAL
 Bye 14
 @SEA
-	Starter	-	Mon 7:15pm CT	6.95
+	Starter	-	Mon 7:15pm CT	6.98
 
 WR
 Ted Hurst
 TB
 Bye 10
 LAC
-	Starter	-	Sun 12:00pm CT	6.24
+	Starter	-	Sun 12:00pm CT	6.27
 
 WR
 CeeDee Lamb
 DAL
 Bye 14
 @SEA
-	Starter	-	Mon 7:15pm CT	18.92
+	Starter	-	Mon 7:15pm CT	18.97
 
 WR
 Tre Tucker
@@ -721,7 +721,7 @@ Anthony Ovalle 0-0
 Capsule
 Email
 Trade
-188.53
+188.46
 PROJ LINEUP
 14
 STARTERS
@@ -769,21 +769,21 @@ Rashee Rice
 KC
 Bye 5
 @LAR
-	Starter	-	Thu 7:15pm CT	12.50
+	Starter	-	Thu 7:15pm CT	12.44
 
 WR
 Jaxon Smith-Njigba
 SEA
 Bye 11
 DAL
-	Starter	-	Mon 7:15pm CT	25.67
+	Starter	-	Mon 7:15pm CT	25.69
 
 WR
 Jaylen Waddle
 DEN
 Bye 10
 MIA
-	Starter	-	Sun 3:05pm CT	10.30
+	Starter	-	Sun 3:05pm CT	10.27
 
 TE
 Sam LaPorta
@@ -831,7 +831,7 @@ Damien Gallardo 0-0
 Capsule
 Email
 Trade
-168.55
+168.58
 PROJ LINEUP
 14
 STARTERS
@@ -879,14 +879,14 @@ George Pickens
 DAL
 Bye 14
 @SEA
-	Starter	-	Mon 7:15pm CT	14.27
+	Starter	-	Mon 7:15pm CT	14.29
 
 WR
 Deebo Samuel
 SF
 Bye 8
 @NYG
-	Starter	Q	Sun 12:00pm CT	9.83
+	Starter	Q	Sun 12:00pm CT	9.85
 
 TE
 Pat Freiermuth
@@ -943,7 +943,7 @@ Add/Drop
 Capsule
 Email
 Trade
-174.88
+174.84
 PROJ LINEUP
 14
 STARTERS
@@ -991,14 +991,14 @@ Matthew Golden
 GB
 Bye 11
 @NO
-	Starter	Q	Sun 12:00pm CT	15.76
+	Starter	Q	Sun 12:00pm CT	15.71
 
 WR
 Justin Jefferson
 MIN
 Bye 6
 CAR
-	Starter	-	Sun 3:25pm CT	17.14
+	Starter	-	Sun 3:25pm CT	17.16
 
 WR
 DeVonta Smith
@@ -1053,7 +1053,7 @@ jon karr 0-0
 Capsule
 Email
 Trade
-177.95
+178.36
 PROJ LINEUP
 14
 STARTERS
@@ -1073,7 +1073,7 @@ Patrick Mahomes
 KC
 Bye 5
 @LAR
-	Starter	-	Thu 7:15pm CT	26.52
+	Starter	-	Thu 7:15pm CT	26.47
 
 RB
 Jahmyr Gibbs
@@ -1094,7 +1094,7 @@ Kyren Williams
 LAR
 Bye 11
 KC
-	Starter	-	Thu 7:15pm CT	13.66
+	Starter	-	Thu 7:15pm CT	13.54
 
 WR
 Tank Dell
@@ -1108,7 +1108,7 @@ Tee Higgins
 CIN
 Bye 6
 @CLE
-	Starter	Q	Sun 12:00pm CT	13.06
+	Starter	Q	Sun 12:00pm CT	12.55
 
 WR
 Tetairoa McMillan
@@ -1157,12 +1157,12 @@ Kansas City Chiefs
 KC
 Bye 5
 @LAR
-	Starter	-	Thu 7:15pm CT	4.06
+	Starter	-	Thu 7:15pm CT	5.15
 Two T's Matt
 Matt Silva 0-0
 Capsule
 Trade
-117.04
+117.05
 PROJ LINEUP
 14
 STARTERS
@@ -1203,7 +1203,7 @@ Emmett Johnson
 KC
 Bye 5
 @LAR
-	Starter	-	Thu 7:15pm CT	8.74
+	Starter	-	Thu 7:15pm CT	8.68
 
 WR
 Antonio Williams
@@ -1224,7 +1224,7 @@ Harold Fannin Jr.
 CLE
 Bye 11
 CIN
-	Starter	Q	Sun 12:00pm CT	13.01
+	Starter	Q	Sun 12:00pm CT	13.09
 
 TE
 Colston Loveland
