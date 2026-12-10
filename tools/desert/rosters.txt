@@ -39,14 +39,14 @@ AVG ROSTER
 12.9
 Players per team
 AVG PROJ
-159.07
+161.53
 Starting lineup
 Bitch Mittens
 Mat Karr 0-0
 Capsule
 Email
 Trade
-187.98
+186.97
 PROJ LINEUP
 14
 STARTERS
@@ -101,7 +101,7 @@ Jalen Coker
 CAR
 Bye 5
 NO
-	Starter	-	Sun 12:00pm CT	11.93
+	Starter	-	Sun 12:00pm CT	10.90
 
 WR
 Rome Odunze
@@ -115,7 +115,7 @@ Chris Olave
 NO
 Bye 8
 @CAR
-	Starter	-	Sun 12:00pm CT	14.08
+	Starter	-	Sun 12:00pm CT	14.10
 
 TE
 George Kittle
@@ -156,7 +156,7 @@ David Garvey 0-0
 Capsule
 Email
 Trade
-153.05
+182.49
 PROJ LINEUP
 14
 STARTERS
@@ -172,11 +172,11 @@ TEN
 	Starter	-	Sun 12:00pm CT	33.01
 
 QB
-Dak Prescott
-DAL
-Bye 14
-bye
-	Starter	-	Bye	--
+Anthony Richardson
+IND
+Bye 13
+@PHI
+	Starter	-	Sun 12:00pm CT	23.76
 
 RB
 Aaron Jones
@@ -200,18 +200,18 @@ Bye 13
 	Starter	-	Sun 12:00pm CT	18.26
 
 WR
+Keenan Allen
+SF
+Bye 8
+LAR
+	Starter	-	Sun 3:25pm CT	8.57
+
+WR
 Stefon Diggs
 WAS
 Bye 7
 HOU
 	Starter	-	Sun 12:00pm CT	11.75
-
-WR
-Cooper Kupp
-SEA
-Bye 11
-NYG
-	Starter	-	Sun 3:25pm CT	5.46
 
 WR
 Jakobi Meyers
@@ -228,11 +228,11 @@ TEN
 	Starter	-	Sun 12:00pm CT	12.93
 
 TE
-Kyle Pitts
-ATL
-Bye 11
-@CLE
-	Starter	Q	Sun 12:00pm CT	9.35
+Tyler Warren
+IND
+Bye 13
+@PHI
+	Starter	-	Sun 12:00pm CT	11.92
 
 K
 Tyler Bass
@@ -265,7 +265,7 @@ Can't stanzus
 Andy Midkiff 0-0
 Capsule
 Trade
-194.85
+196.06
 PROJ LINEUP
 14
 STARTERS
@@ -313,7 +313,7 @@ KC Concepcion
 CLE
 Bye 11
 ATL
-	Starter	Q	Sun 12:00pm CT	10.96
+	Starter	Q	Sun 12:00pm CT	10.95
 
 WR
 Drake London
@@ -327,7 +327,7 @@ Malik Nabers
 NYG
 Bye 8
 @SEA
-	Starter	Q	Sun 3:25pm CT	12.93
+	Starter	Q	Sun 3:25pm CT	14.15
 
 WR
 Parker Washington
@@ -374,7 +374,7 @@ Ceedeez Nutz
 Dylan 0-0
 Capsule
 Trade
-183.85
+183.91
 PROJ LINEUP
 14
 STARTERS
@@ -415,7 +415,7 @@ Kenneth Walker III
 KC
 Bye 5
 @CIN
-	Starter	-	Sun 12:00pm CT	20.88
+	Starter	-	Sun 12:00pm CT	20.94
 
 WR
 Davante Adams
@@ -484,7 +484,7 @@ jason twede 0-0
 Capsule
 Email
 Trade
-200.15
+200.10
 PROJ LINEUP
 14
 STARTERS
@@ -504,7 +504,7 @@ C.J. Stroud
 HOU
 Bye 8
 @WAS
-	Starter	-	Sun 12:00pm CT	27.30
+	Starter	-	Sun 12:00pm CT	27.25
 
 RB
 Saquon Barkley
@@ -604,7 +604,7 @@ ELEVE11s
 Jason Lucas 0-0
 Capsule
 Trade
-147.57
+147.51
 PROJ LINEUP
 14
 STARTERS
@@ -624,7 +624,7 @@ Shedeur Sanders
 CLE
 Bye 11
 ATL
-	Starter	-	Sun 12:00pm CT	24.49
+	Starter	-	Sun 12:00pm CT	24.44
 
 RB
 James Cook
@@ -652,7 +652,7 @@ Luther Burden III
 CHI
 Bye 10
 @MIA
-	Starter	-	Sun 12:00pm CT	13.05
+	Starter	-	Sun 12:00pm CT	13.04
 
 WR
 Josh Cameron
@@ -721,7 +721,7 @@ Anthony Ovalle 0-0
 Capsule
 Email
 Trade
-178.51
+178.44
 PROJ LINEUP
 14
 STARTERS
@@ -776,7 +776,7 @@ Jaxon Smith-Njigba
 SEA
 Bye 11
 NYG
-	Starter	-	Sun 3:25pm CT	20.82
+	Starter	-	Sun 3:25pm CT	20.81
 
 TE
 Tucker Kraft
@@ -797,7 +797,7 @@ Isaiah Likely
 NYG
 Bye 8
 @SEA
-	Starter	P	Sun 3:25pm CT	14.12
+	Starter	P	Sun 3:25pm CT	14.06
 
 K
 Eddy Pineiro
@@ -943,7 +943,7 @@ Add/Drop
 Capsule
 Email
 Trade
-192.86
+192.73
 PROJ LINEUP
 14
 STARTERS
@@ -998,7 +998,7 @@ Justin Jefferson
 MIN
 Bye 6
 @NE
-	Starter	-	Thu 7:15pm CT	18.67
+	Starter	-	Thu 7:15pm CT	18.69
 
 WR
 DeVonta Smith
@@ -1022,11 +1022,11 @@ Bye 9
 	Starter	Q	Sun 12:00pm CT	15.51
 
 K
-Joey Slye
-TEN
-Bye 9
-@DET
-	Starter	-	Sun 12:00pm CT	7.25
+Matt Gay
+LV
+Bye 13
+LAC
+	Starter	-	Sun 3:05pm CT	8.10
 
 K
 Andre Szmyt
@@ -1043,17 +1043,17 @@ Bye 7
 	Starter	-	Sun 7:20pm CT	5.81
 
 D/ST
-Philadelphia Eagles
-PHI
-Bye 10
-IND
-	Starter	-	Sun 12:00pm CT	5.97
+New York Jets
+NYJ
+Bye 13
+DEN
+	Starter	-	Sun 12:00pm CT	4.97
 TEAM NATRON
 jon karr 0-0
 Capsule
 Email
 Trade
-188.03
+188.18
 PROJ LINEUP
 14
 STARTERS
@@ -1108,14 +1108,14 @@ Tee Higgins
 CIN
 Bye 6
 KC
-	Starter	Q	Sun 12:00pm CT	14.31
+	Starter	Q	Sun 12:00pm CT	14.30
 
 WR
 Tetairoa McMillan
 CAR
 Bye 5
 NO
-	Starter	-	Sun 12:00pm CT	14.33
+	Starter	-	Sun 12:00pm CT	14.49
 
 WR
 Courtland Sutton
@@ -1162,7 +1162,7 @@ Two T's Matt
 Matt Silva 0-0
 Capsule
 Trade
-117.41
+117.38
 PROJ LINEUP
 14
 STARTERS
@@ -1217,14 +1217,14 @@ D.K. Metcalf
 PIT
 Bye 9
 @JAX
-	Starter	-	Mon 7:15pm CT	10.04
+	Starter	-	Mon 7:15pm CT	10.03
 
 TE
 Harold Fannin Jr.
 CLE
 Bye 11
 ATL
-	Starter	Q	Sun 12:00pm CT	12.91
+	Starter	Q	Sun 12:00pm CT	12.89
 
 TE
 Trey McBride
