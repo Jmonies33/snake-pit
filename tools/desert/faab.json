@@ -961,6 +961,54 @@
       "pos": "TE",
       "amount": 6.21,
       "dropped": "Colston Loveland"
+    },
+    {
+      "week": 14,
+      "team": "Raiders of the Lost Title",
+      "player": "Matt Gay",
+      "pos": "K",
+      "amount": 1.03,
+      "dropped": "Joey Slye"
+    },
+    {
+      "week": 14,
+      "team": "Raiders of the Lost Title",
+      "player": "New York Jets",
+      "pos": "DST",
+      "amount": 0.03,
+      "dropped": "Philadelphia Eagles"
+    },
+    {
+      "week": 14,
+      "team": "BOSSMAN",
+      "player": "Anthony Richardson",
+      "pos": "QB",
+      "amount": 2.33,
+      "dropped": "Dak Prescott"
+    },
+    {
+      "week": 14,
+      "team": "BOSSMAN",
+      "player": "Tyler Warren",
+      "pos": "TE",
+      "amount": 37.21,
+      "dropped": "Kyle Pitts"
+    },
+    {
+      "week": 14,
+      "team": "BOSSMAN",
+      "player": "Keenan Allen",
+      "pos": "WR",
+      "amount": 18.11,
+      "dropped": "Cooper Kupp"
+    },
+    {
+      "week": 13,
+      "team": "Bitch Mittens",
+      "player": "Budget correction per Jennifer's 12/8 post (Tucker Kraft wk12 $13.78 not charged)",
+      "pos": "-",
+      "amount": -13.78,
+      "dropped": ""
     }
   ]
 }
