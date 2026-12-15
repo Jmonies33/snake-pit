@@ -6,11 +6,11 @@
 "players": [
 {
 "pos": "QB",
-"name": "Matthew Stafford",
-"team": "LAR",
-"bye": 11,
-"inj": "P",
-"wk1": 23.3
+"name": "Joe Milton III",
+"team": "PHI",
+"bye": 10,
+"inj": "",
+"wk1": 23.27
 },
 {
 "pos": "QB",
@@ -50,7 +50,7 @@
 "team": "MIN",
 "bye": 6,
 "inj": "",
-"wk1": 9.42
+"wk1": 9.45
 },
 {
 "pos": "WR",
@@ -58,7 +58,7 @@
 "team": "CAR",
 "bye": 5,
 "inj": "",
-"wk1": 10.9
+"wk1": 11.9
 },
 {
 "pos": "WR",
@@ -74,7 +74,7 @@
 "team": "NO",
 "bye": 8,
 "inj": "",
-"wk1": 14.1
+"wk1": 14.08
 },
 {
 "pos": "TE",
@@ -90,7 +90,7 @@
 "team": "HOU",
 "bye": 8,
 "inj": "",
-"wk1": 8.59
+"wk1": 8.38
 },
 {
 "pos": "K",
@@ -98,7 +98,7 @@
 "team": "TB",
 "bye": 10,
 "inj": "",
-"wk1": 8.02
+"wk1": 8.44
 },
 {
 "pos": "DST",
@@ -106,7 +106,7 @@
 "team": "SF",
 "bye": 8,
 "inj": "",
-"wk1": 5.72
+"wk1": 5.84
 },
 {
 "pos": "DST",
@@ -148,6 +148,14 @@
 },
 {
 "pos": "RB",
+"name": "Christian McCaffrey",
+"team": "SF",
+"bye": 8,
+"inj": "",
+"wk1": 18.64
+},
+{
+"pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
 "bye": 10,
@@ -155,20 +163,12 @@
 "wk1": 11.94
 },
 {
-"pos": "RB",
-"name": "Jonathan Taylor",
-"team": "IND",
-"bye": 13,
-"inj": "",
-"wk1": 18.26
-},
-{
 "pos": "WR",
 "name": "Keenan Allen",
 "team": "SF",
 "bye": 8,
 "inj": "",
-"wk1": 8.57
+"wk1": 8.44
 },
 {
 "pos": "WR",
@@ -208,7 +208,7 @@
 "team": "BUF",
 "bye": 7,
 "inj": "",
-"wk1": 8.46
+"wk1": 8.73
 },
 {
 "pos": "K",
@@ -216,7 +216,7 @@
 "team": "SEA",
 "bye": 11,
 "inj": "",
-"wk1": 8.33
+"wk1": 8.69
 },
 {
 "pos": "DST",
@@ -262,14 +262,14 @@
 "team": "DEN",
 "bye": 10,
 "inj": "",
-"wk1": 15.44
+"wk1": 15.5
 },
 {
 "pos": "RB",
 "name": "Josh Jacobs",
 "team": "GB",
 "bye": 11,
-"inj": "Q",
+"inj": "",
 "wk1": 14.08
 },
 {
@@ -285,8 +285,8 @@
 "name": "KC Concepcion",
 "team": "CLE",
 "bye": 11,
-"inj": "Q",
-"wk1": 10.95
+"inj": "",
+"wk1": 10.96
 },
 {
 "pos": "WR",
@@ -294,15 +294,15 @@
 "team": "ATL",
 "bye": 11,
 "inj": "",
-"wk1": 14.49
+"wk1": 14.52
 },
 {
 "pos": "WR",
 "name": "Malik Nabers",
 "team": "NYG",
 "bye": 8,
-"inj": "Q",
-"wk1": 14.15
+"inj": "",
+"wk1": 14.14
 },
 {
 "pos": "WR",
@@ -310,39 +310,39 @@
 "team": "JAX",
 "bye": 7,
 "inj": "Q",
-"wk1": 13.67
+"wk1": 0.0
 },
 {
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
 "bye": 13,
-"inj": "Q",
+"inj": "",
 "wk1": 18.87
 },
 {
 "pos": "K",
-"name": "Brandon Aubrey",
-"team": "DAL",
-"bye": 14,
+"name": "Jason Sanders",
+"team": "NYJ",
+"bye": 13,
 "inj": "",
-"wk1": null
+"wk1": 7.75
 },
 {
 "pos": "K",
-"name": "Cairo Santos",
-"team": "CHI",
-"bye": 10,
+"name": "Joey Slye",
+"team": "TEN",
+"bye": 9,
 "inj": "",
-"wk1": 8.52
+"wk1": 8.0
 },
 {
 "pos": "DST",
-"name": "Jacksonville Jaguars",
-"team": "JAX",
-"bye": 7,
+"name": "Philadelphia Eagles",
+"team": "PHI",
+"bye": 10,
 "inj": "",
-"wk1": 6.05
+"wk1": 5.97
 },
 {
 "pos": "DST",
@@ -371,7 +371,7 @@
 "name": "Bryce Young",
 "team": "CAR",
 "bye": 5,
-"inj": "P",
+"inj": "",
 "wk1": 26.67
 },
 {
@@ -387,7 +387,7 @@
 "name": "Cam Skattebo",
 "team": "NYG",
 "bye": 8,
-"inj": "Q",
+"inj": "",
 "wk1": 8.92
 },
 {
@@ -396,15 +396,7 @@
 "team": "KC",
 "bye": 5,
 "inj": "",
-"wk1": 20.94
-},
-{
-"pos": "WR",
-"name": "Davante Adams",
-"team": "LAR",
-"bye": 11,
-"inj": "IR",
-"wk1": 0.0
+"wk1": 21.06
 },
 {
 "pos": "WR",
@@ -412,7 +404,7 @@
 "team": "CIN",
 "bye": 6,
 "inj": "",
-"wk1": 18.69
+"wk1": 18.74
 },
 {
 "pos": "WR",
@@ -420,7 +412,7 @@
 "team": "KC",
 "bye": 5,
 "inj": "",
-"wk1": 10.5
+"wk1": 10.53
 },
 {
 "pos": "WR",
@@ -439,12 +431,20 @@
 "wk1": 12.47
 },
 {
+"pos": "WR",
+"name": "Khalil Shakir",
+"team": "BUF",
+"bye": 7,
+"inj": "",
+"wk1": 10.03
+},
+{
 "pos": "K",
 "name": "Chris Boswell",
 "team": "PIT",
 "bye": 9,
 "inj": "",
-"wk1": 7.13
+"wk1": 7.61
 },
 {
 "pos": "K",
@@ -452,7 +452,7 @@
 "team": "WAS",
 "bye": 7,
 "inj": "",
-"wk1": 7.5
+"wk1": 8.01
 },
 {
 "pos": "DST",
@@ -481,7 +481,7 @@
 "name": "Trevor Lawrence",
 "team": "JAX",
 "bye": 7,
-"inj": "",
+"inj": "Q",
 "wk1": 27.15
 },
 {
@@ -490,15 +490,7 @@
 "team": "HOU",
 "bye": 8,
 "inj": "",
-"wk1": 27.25
-},
-{
-"pos": "RB",
-"name": "Saquon Barkley",
-"team": "PHI",
-"bye": 10,
-"inj": "P",
-"wk1": 15.08
+"wk1": 27.3
 },
 {
 "pos": "RB",
@@ -510,11 +502,19 @@
 },
 {
 "pos": "RB",
-"name": "Christian McCaffrey",
-"team": "SF",
-"bye": 8,
+"name": "Bucky Irving",
+"team": "TB",
+"bye": 10,
 "inj": "",
-"wk1": 18.64
+"wk1": 19.46
+},
+{
+"pos": "RB",
+"name": "Jonathan Taylor",
+"team": "IND",
+"bye": 13,
+"inj": "",
+"wk1": 18.26
 },
 {
 "pos": "WR",
@@ -538,14 +538,14 @@
 "team": "BUF",
 "bye": 7,
 "inj": "",
-"wk1": 12.17
+"wk1": 12.15
 },
 {
 "pos": "WR",
 "name": "Christian Watson",
 "team": "GB",
 "bye": 11,
-"inj": "Q",
+"inj": "",
 "wk1": 14.43
 },
 {
@@ -554,7 +554,7 @@
 "team": "NYJ",
 "bye": 13,
 "inj": "",
-"wk1": 12.86
+"wk1": 12.81
 },
 {
 "pos": "K",
@@ -562,7 +562,7 @@
 "team": "JAX",
 "bye": 7,
 "inj": "",
-"wk1": 8.61
+"wk1": 8.47
 },
 {
 "pos": "K",
@@ -570,7 +570,7 @@
 "team": "MIN",
 "bye": 6,
 "inj": "",
-"wk1": 8.42
+"wk1": 8.3
 },
 {
 "pos": "DST",
@@ -608,7 +608,15 @@
 "team": "CLE",
 "bye": 11,
 "inj": "",
-"wk1": 24.44
+"wk1": 24.49
+},
+{
+"pos": "RB",
+"name": "Saquon Barkley",
+"team": "PHI",
+"bye": 10,
+"inj": "",
+"wk1": 15.08
 },
 {
 "pos": "RB",
@@ -620,19 +628,11 @@
 },
 {
 "pos": "RB",
-"name": "Bucky Irving",
-"team": "TB",
-"bye": 10,
+"name": "Woody Marks",
+"team": "HOU",
+"bye": 8,
 "inj": "",
-"wk1": 19.46
-},
-{
-"pos": "RB",
-"name": "Chris Rodriguez Jr.",
-"team": "JAX",
-"bye": 7,
-"inj": "",
-"wk1": 5.1
+"wk1": 11.74
 },
 {
 "pos": "WR",
@@ -640,15 +640,7 @@
 "team": "CHI",
 "bye": 10,
 "inj": "",
-"wk1": 13.04
-},
-{
-"pos": "WR",
-"name": "Josh Cameron",
-"team": "JAX",
-"bye": 7,
-"inj": "",
-"wk1": 6.05
+"wk1": 13.05
 },
 {
 "pos": "WR",
@@ -671,8 +663,16 @@
 "name": "CeeDee Lamb",
 "team": "DAL",
 "bye": 14,
+"inj": "Q",
+"wk1": 19.02
+},
+{
+"pos": "WR",
+"name": "Xavier Restrepo",
+"team": "TEN",
+"bye": 9,
 "inj": "",
-"wk1": null
+"wk1": 6.65
 },
 {
 "pos": "K",
@@ -680,7 +680,7 @@
 "team": "CAR",
 "bye": 5,
 "inj": "",
-"wk1": 7.35
+"wk1": 8.49
 },
 {
 "pos": "K",
@@ -688,7 +688,7 @@
 "team": "DEN",
 "bye": 10,
 "inj": "",
-"wk1": 7.27
+"wk1": 8.38
 },
 {
 "pos": "DST",
@@ -700,11 +700,11 @@
 },
 {
 "pos": "DST",
-"name": "Dallas Cowboys",
-"team": "DAL",
-"bye": 14,
+"name": "Jacksonville Jaguars",
+"team": "JAX",
+"bye": 7,
 "inj": "",
-"wk1": null
+"wk1": 6.05
 },
 {
 "pos": "K",
@@ -712,7 +712,7 @@
 "team": "NE",
 "bye": 11,
 "inj": "",
-"wk1": 6.28
+"wk1": 5.11
 }
 ]
 },
@@ -725,24 +725,24 @@
 "name": "Jayden Daniels",
 "team": "WAS",
 "bye": 7,
-"inj": "Q",
+"inj": "",
 "wk1": 25.81
 },
 {
 "pos": "QB",
-"name": "J.J. McCarthy",
-"team": "NYG",
-"bye": 8,
+"name": "Justin Herbert",
+"team": "LAC",
+"bye": 7,
 "inj": "",
-"wk1": 20.86
+"wk1": 26.14
 },
 {
 "pos": "RB",
-"name": "Tyler Allgeier",
-"team": "ARI",
-"bye": 14,
+"name": "Breece Hall",
+"team": "NYJ",
+"bye": 13,
 "inj": "",
-"wk1": null
+"wk1": 12.16
 },
 {
 "pos": "RB",
@@ -754,19 +754,19 @@
 },
 {
 "pos": "RB",
-"name": "Quinshon Judkins",
+"name": "Dylan Sampson",
 "team": "CLE",
 "bye": 11,
-"inj": "Q",
-"wk1": 13.12
+"inj": "",
+"wk1": 6.2
 },
 {
 "pos": "WR",
 "name": "Rashee Rice",
 "team": "KC",
 "bye": 5,
-"inj": "P",
-"wk1": 12.46
+"inj": "",
+"wk1": 12.52
 },
 {
 "pos": "WR",
@@ -774,15 +774,15 @@
 "team": "SEA",
 "bye": 11,
 "inj": "",
-"wk1": 20.81
+"wk1": 20.8
 },
 {
 "pos": "TE",
 "name": "Tucker Kraft",
 "team": "GB",
 "bye": 11,
-"inj": "",
-"wk1": 11.05
+"inj": "O",
+"wk1": 0.0
 },
 {
 "pos": "TE",
@@ -797,7 +797,7 @@
 "name": "Isaiah Likely",
 "team": "NYG",
 "bye": 8,
-"inj": "P",
+"inj": "",
 "wk1": 14.06
 },
 {
@@ -806,7 +806,7 @@
 "team": "SF",
 "bye": 8,
 "inj": "",
-"wk1": 7.09
+"wk1": 5.77
 },
 {
 "pos": "K",
@@ -814,7 +814,7 @@
 "team": "NYG",
 "bye": 8,
 "inj": "",
-"wk1": 6.59
+"wk1": 7.76
 },
 {
 "pos": "DST",
@@ -884,7 +884,7 @@
 "team": "DAL",
 "bye": 14,
 "inj": "",
-"wk1": null
+"wk1": 14.38
 },
 {
 "pos": "WR",
@@ -899,7 +899,7 @@
 "name": "Pat Freiermuth",
 "team": "PIT",
 "bye": 9,
-"inj": "Q",
+"inj": "",
 "wk1": 8.87
 },
 {
@@ -908,7 +908,7 @@
 "team": "MIN",
 "bye": 6,
 "inj": "",
-"wk1": 12.64
+"wk1": 12.7
 },
 {
 "pos": "TE",
@@ -916,7 +916,7 @@
 "team": "BUF",
 "bye": 7,
 "inj": "",
-"wk1": 10.09
+"wk1": 10.14
 },
 {
 "pos": "K",
@@ -924,7 +924,7 @@
 "team": "DET",
 "bye": 6,
 "inj": "",
-"wk1": 9.26
+"wk1": 9.53
 },
 {
 "pos": "K",
@@ -932,7 +932,7 @@
 "team": "PHI",
 "bye": 10,
 "inj": "",
-"wk1": 6.79
+"wk1": 5.41
 },
 {
 "pos": "DST",
@@ -958,19 +958,19 @@
 "players": [
 {
 "pos": "QB",
-"name": "Joe Milton III",
-"team": "PHI",
-"bye": 10,
-"inj": "P",
-"wk1": 23.27
-},
-{
-"pos": "QB",
 "name": "Bo Nix",
 "team": "DEN",
 "bye": 10,
 "inj": "",
 "wk1": 23.47
+},
+{
+"pos": "QB",
+"name": "Dak Prescott",
+"team": "DAL",
+"bye": 14,
+"inj": "",
+"wk1": 26.7
 },
 {
 "pos": "RB",
@@ -986,22 +986,22 @@
 "team": "TEN",
 "bye": 9,
 "inj": "",
-"wk1": 15.84
+"wk1": 15.96
 },
 {
 "pos": "RB",
 "name": "Javonte Williams",
 "team": "DAL",
 "bye": 14,
-"inj": "",
-"wk1": null
+"inj": "Q",
+"wk1": 15.34
 },
 {
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
 "bye": 11,
-"inj": "Q",
+"inj": "",
 "wk1": 15.46
 },
 {
@@ -1010,14 +1010,14 @@
 "team": "MIN",
 "bye": 6,
 "inj": "",
-"wk1": 18.69
+"wk1": 18.49
 },
 {
 "pos": "WR",
 "name": "DeVonta Smith",
 "team": "PHI",
 "bye": 10,
-"inj": "Q",
+"inj": "",
 "wk1": 16.37
 },
 {
@@ -1033,7 +1033,7 @@
 "name": "Carnell Tate",
 "team": "TEN",
 "bye": 9,
-"inj": "Q",
+"inj": "",
 "wk1": 15.51
 },
 {
@@ -1042,7 +1042,7 @@
 "team": "LV",
 "bye": 13,
 "inj": "",
-"wk1": 8.1
+"wk1": 8.37
 },
 {
 "pos": "K",
@@ -1050,7 +1050,7 @@
 "team": "CLE",
 "bye": 11,
 "inj": "",
-"wk1": 7.42
+"wk1": 8.02
 },
 {
 "pos": "DST",
@@ -1079,7 +1079,7 @@
 "name": "Joe Burrow",
 "team": "CIN",
 "bye": 6,
-"inj": "Q",
+"inj": "",
 "wk1": 27.6
 },
 {
@@ -1087,7 +1087,7 @@
 "name": "Patrick Mahomes",
 "team": "KC",
 "bye": 5,
-"inj": "P",
+"inj": "Q",
 "wk1": 29.53
 },
 {
@@ -1096,7 +1096,7 @@
 "team": "DET",
 "bye": 6,
 "inj": "Q",
-"wk1": 25.76
+"wk1": 25.4
 },
 {
 "pos": "RB",
@@ -1111,7 +1111,7 @@
 "name": "Kyren Williams",
 "team": "LAR",
 "bye": 11,
-"inj": "Q",
+"inj": "",
 "wk1": 10.82
 },
 {
@@ -1120,7 +1120,7 @@
 "team": "HOU",
 "bye": 8,
 "inj": "Q",
-"wk1": 6.32
+"wk1": 6.46
 },
 {
 "pos": "WR",
@@ -1128,7 +1128,7 @@
 "team": "CIN",
 "bye": 6,
 "inj": "Q",
-"wk1": 14.3
+"wk1": 14.31
 },
 {
 "pos": "WR",
@@ -1136,7 +1136,7 @@
 "team": "CAR",
 "bye": 5,
 "inj": "",
-"wk1": 14.49
+"wk1": 14.5
 },
 {
 "pos": "WR",
@@ -1144,7 +1144,7 @@
 "team": "DEN",
 "bye": 10,
 "inj": "",
-"wk1": 6.71
+"wk1": 6.54
 },
 {
 "pos": "TE",
@@ -1160,7 +1160,7 @@
 "team": "CIN",
 "bye": 6,
 "inj": "",
-"wk1": 7.24
+"wk1": 8.56
 },
 {
 "pos": "K",
@@ -1202,11 +1202,11 @@
 },
 {
 "pos": "QB",
-"name": "Michael Penix Jr.",
-"team": "ATL",
-"bye": 11,
-"inj": "IR",
-"wk1": 0.0
+"name": "Fernando Mendoza",
+"team": "LV",
+"bye": 13,
+"inj": "",
+"wk1": 26.0
 },
 {
 "pos": "RB",
@@ -1222,7 +1222,7 @@
 "team": "MIA",
 "bye": 6,
 "inj": "Q",
-"wk1": 11.62
+"wk1": 10.74
 },
 {
 "pos": "RB",
@@ -1246,15 +1246,15 @@
 "team": "PIT",
 "bye": 9,
 "inj": "",
-"wk1": 10.03
+"wk1": 10.01
 },
 {
 "pos": "TE",
 "name": "Harold Fannin Jr.",
 "team": "CLE",
 "bye": 11,
-"inj": "Q",
-"wk1": 12.89
+"inj": "",
+"wk1": 12.91
 },
 {
 "pos": "TE",
@@ -1262,7 +1262,7 @@
 "team": "ARI",
 "bye": 14,
 "inj": "",
-"wk1": null
+"wk1": 18.9
 },
 {
 "pos": "TE",
@@ -1278,15 +1278,7 @@
 "team": "LAC",
 "bye": 7,
 "inj": "",
-"wk1": 7.97
-},
-{
-"pos": "K",
-"name": "Chad Ryland",
-"team": "ARI",
-"bye": 14,
-"inj": "",
-"wk1": null
+"wk1": 7.94
 },
 {
 "pos": "DST",
@@ -1303,6 +1295,14 @@
 "bye": 7,
 "inj": "",
 "wk1": 5.57
+},
+{
+"pos": "K",
+"name": "Spencer Shrader",
+"team": "IND",
+"bye": 13,
+"inj": "",
+"wk1": 8.27
 }
 ]
 }
