@@ -921,7 +921,7 @@ Jake Elliott
 PHI
 Bye 10
 SEA
-	Starter	-	Sat 4:00pm CT	5.41
+	Starter	P	Sat 4:00pm CT	5.41
 
 D/ST
 Cleveland Browns
@@ -1005,7 +1005,7 @@ DeVonta Smith
 PHI
 Bye 10
 SEA
-	Starter	-	Sat 4:00pm CT	16.37
+	Starter	P	Sat 4:00pm CT	16.37
 
 WR
 Amon-Ra St. Brown
