@@ -39,27 +39,20 @@ AVG ROSTER
 12.9
 Players per team
 AVG PROJ
-174.08
+169.93
 Starting lineup
 Bitch Mittens
 Mat Karr 0-0
 Capsule
 Email
 Trade
-187.96
+159.99
 PROJ LINEUP
-14
+12
 STARTERS
-0
+2
 BENCH
 PLAYER	STATUS	INJ	GAME	PROJ
-
-QB
-Joe Milton III
-PHI
-Bye 10
-SEA
-	Starter	-	Sat 4:00pm CT	16.15
 
 QB
 Caleb Williams
@@ -81,13 +74,6 @@ BAL
 Bye 13
 @PIT
 	Starter	-	Sun 12:00pm CT	15.38
-
-RB
-Jordan Mason
-MIN
-Bye 6
-DET
-	Starter	-	Sun 7:20pm CT	11.82
 
 WR
 Jordan Addison
@@ -151,12 +137,26 @@ LAR
 Bye 11
 DAL
 	Starter	-	Sun 3:25pm CT	4.56
+
+QB
+Spencer Rattler
+NO
+Bye 8
+@TB
+	Bench	-	Sun 12:00pm CT	22.77
+
+RB
+Sean Tucker
+TB
+Bye 10
+NO
+	Bench	-	Sun 12:00pm CT	13.96
 BOSSMAN
 David Garvey 0-0
 Capsule
 Email
 Trade
-178.03
+180.09
 PROJ LINEUP
 14
 STARTERS
@@ -179,6 +179,13 @@ Bye 13
 	Starter	-	Sun 12:00pm CT	27.50
 
 RB
+Tyler Allgeier
+ARI
+Bye 14
+NYJ
+	Starter	-	Sun 3:05pm CT	11.52
+
+RB
 Aaron Jones
 MIN
 Bye 6
@@ -192,13 +199,6 @@ Bye 8
 @LAC
 	Starter	-	Thu 7:15pm CT	20.84
 
-RB
-Kyle Monangai
-CHI
-Bye 10
-@BUF
-	Starter	-	Sat 7:20pm CT	9.58
-
 WR
 Keenan Allen
 SF
@@ -211,7 +211,7 @@ Stefon Diggs
 WAS
 Bye 7
 ATL
-	Starter	-	Sun 12:00pm CT	11.95
+	Starter	-	Sun 12:00pm CT	12.07
 
 WR
 Jakobi Meyers
@@ -265,11 +265,11 @@ Can't stanzus
 Andy Midkiff 0-0
 Capsule
 Trade
-212.33
+194.30
 PROJ LINEUP
-14
+11
 STARTERS
-0
+3
 BENCH
 PLAYER	STATUS	INJ	GAME	PROJ
 
@@ -351,30 +351,30 @@ Bye 13
 	Starter	-	Sun 3:05pm CT	9.52
 
 K
-Joey Slye
-TEN
-Bye 9
-IND
-	Starter	-	Sun 12:00pm CT	7.60
+Brandon Aubrey
+DAL
+Bye 14
+@LAR
+	Bench	-	Sun 3:25pm CT	8.12
 
 D/ST
-Philadelphia Eagles
-PHI
-Bye 10
-SEA
-	Starter	-	Sat 4:00pm CT	5.08
+New England Patriots
+NE
+Bye 11
+@KC
+	Bench	-	Mon 7:15pm CT	4.12
 
 D/ST
-Detroit Lions
-DET
-Bye 6
-@MIN
-	Starter	-	Sun 7:20pm CT	5.36
+Baltimore Ravens
+BAL
+Bye 13
+@PIT
+	Bench	-	Sun 12:00pm CT	5.39
 Ceedeez Nutz
 Dylan 0-0
 Capsule
 Trade
-203.90
+204.01
 PROJ LINEUP
 14
 STARTERS
@@ -387,7 +387,7 @@ Brock Purdy
 SF
 Bye 8
 @LAC
-	Starter	-	Thu 7:15pm CT	32.93
+	Starter	-	Thu 7:15pm CT	32.98
 
 QB
 Bryce Young
@@ -443,7 +443,7 @@ Ladd McConkey
 LAC
 Bye 7
 SF
-	Starter	-	Thu 7:15pm CT	13.01
+	Starter	-	Thu 7:15pm CT	13.07
 
 WR
 Khalil Shakir
@@ -484,7 +484,7 @@ jason twede 0-0
 Capsule
 Email
 Trade
-189.35
+189.72
 PROJ LINEUP
 14
 STARTERS
@@ -539,7 +539,7 @@ Zay Flowers
 BAL
 Bye 13
 @PIT
-	Starter	Q	Sun 12:00pm CT	14.72
+	Starter	Q	Sun 12:00pm CT	15.09
 
 WR
 D.J. Moore
@@ -604,7 +604,7 @@ ELEVE11s
 Jason Lucas 0-0
 Capsule
 Trade
-173.24
+173.10
 PROJ LINEUP
 14
 STARTERS
@@ -673,14 +673,14 @@ CeeDee Lamb
 DAL
 Bye 14
 @LAR
-	Starter	-	Sun 3:25pm CT	18.82
+	Starter	-	Sun 3:25pm CT	18.85
 
 WR
 Xavier Restrepo
 TEN
 Bye 9
 IND
-	Starter	-	Sun 12:00pm CT	6.93
+	Starter	-	Sun 12:00pm CT	6.76
 
 K
 Ryan Fitzgerald
@@ -721,7 +721,7 @@ Anthony Ovalle 0-0
 Capsule
 Email
 Trade
-183.16
+183.15
 PROJ LINEUP
 14
 STARTERS
@@ -741,7 +741,7 @@ Justin Herbert
 LAC
 Bye 7
 SF
-	Starter	-	Thu 7:15pm CT	25.80
+	Starter	-	Thu 7:15pm CT	25.85
 
 RB
 Breece Hall
@@ -776,7 +776,7 @@ Jaxon Smith-Njigba
 SEA
 Bye 11
 @PHI
-	Starter	-	Sat 4:00pm CT	22.82
+	Starter	-	Sat 4:00pm CT	22.76
 
 TE
 Tucker Kraft
@@ -831,7 +831,7 @@ Damien Gallardo 0-0
 Capsule
 Email
 Trade
-182.65
+182.55
 PROJ LINEUP
 14
 STARTERS
@@ -844,14 +844,14 @@ Josh Allen
 BUF
 Bye 7
 CHI
-	Starter	-	Sat 7:20pm CT	32.29
+	Starter	-	Sat 7:20pm CT	32.24
 
 QB
 Sam Darnold
 SEA
 Bye 11
 @PHI
-	Starter	-	Sat 4:00pm CT	25.35
+	Starter	-	Sat 4:00pm CT	25.30
 
 RB
 Ashton Jeanty
@@ -893,7 +893,7 @@ Pat Freiermuth
 PIT
 Bye 9
 BAL
-	Starter	-	Sun 12:00pm CT	10.17
+	Starter	-	Sun 12:00pm CT	10.20
 
 TE
 T.J. Hockenson
@@ -921,7 +921,7 @@ Jake Elliott
 PHI
 Bye 10
 SEA
-	Starter	-	Sat 4:00pm CT	5.17
+	Starter	-	Sat 4:00pm CT	5.14
 
 D/ST
 Cleveland Browns
@@ -943,7 +943,7 @@ Add/Drop
 Capsule
 Email
 Trade
-215.87
+215.98
 PROJ LINEUP
 14
 STARTERS
@@ -1005,7 +1005,7 @@ DeVonta Smith
 PHI
 Bye 10
 SEA
-	Starter	-	Sat 4:00pm CT	13.10
+	Starter	-	Sat 4:00pm CT	13.09
 
 WR
 Amon-Ra St. Brown
@@ -1047,17 +1047,17 @@ New York Jets
 NYJ
 Bye 13
 @ARI
-	Starter	-	Sun 3:05pm CT	7.23
+	Starter	-	Sun 3:05pm CT	7.35
 TEAM NATRON
 jon karr 0-0
 Capsule
 Email
 Trade
-192.43
+186.33
 PROJ LINEUP
-14
+13
 STARTERS
-0
+1
 BENCH
 PLAYER	STATUS	INJ	GAME	PROJ
 
@@ -1095,13 +1095,6 @@ LAR
 Bye 11
 DAL
 	Starter	Q	Sun 3:25pm CT	13.60
-
-WR
-Tank Dell
-HOU
-Bye 8
-JAX
-	Starter	Q	Sun 12:00pm CT	6.10
 
 WR
 Tee Higgins
@@ -1158,6 +1151,13 @@ KC
 Bye 5
 NE
 	Starter	-	Mon 7:15pm CT	5.99
+
+WR
+Jaylen Waddle
+DEN
+Bye 10
+@LV
+	Bench	P	Sun 3:25pm CT	10.54
 Two T's Matt
 Matt Silva 0-0
 Capsule
@@ -1217,7 +1217,7 @@ D.K. Metcalf
 PIT
 Bye 9
 BAL
-	Starter	-	Sun 12:00pm CT	11.86
+	Starter	-	Sun 12:00pm CT	11.88
 
 TE
 Harold Fannin Jr.
@@ -1231,7 +1231,7 @@ Trey McBride
 ARI
 Bye 14
 NYJ
-	Starter	-	Sun 3:05pm CT	21.12
+	Starter	-	Sun 3:05pm CT	21.10
 
 TE
 Sam Roush
