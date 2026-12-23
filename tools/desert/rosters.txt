@@ -39,14 +39,14 @@ AVG ROSTER
 12.9
 Players per team
 AVG PROJ
-174.44
+174.42
 Starting lineup
 Bitch Mittens
 Mat Karr 0-0
 Capsule
 Email
 Trade
-192.33
+192.42
 PROJ LINEUP
 14
 STARTERS
@@ -101,7 +101,7 @@ Jalen Coker
 CAR
 Bye 5
 @PIT
-	Starter	-	Sun 12:00pm CT	10.61
+	Starter	-	Sun 12:00pm CT	10.68
 
 WR
 D.J. Moore
@@ -122,7 +122,7 @@ Chris Olave
 NO
 Bye 8
 ARI
-	Starter	-	Sun 12:00pm CT	15.61
+	Starter	-	Sun 12:00pm CT	15.63
 
 K
 Ka'imi Fairbairn
@@ -156,7 +156,7 @@ David Garvey 0-0
 Capsule
 Email
 Trade
-183.41
+183.43
 PROJ LINEUP
 14
 STARTERS
@@ -225,7 +225,7 @@ Tommy Tremble
 CAR
 Bye 5
 @PIT
-	Starter	-	Sun 12:00pm CT	9.20
+	Starter	-	Sun 12:00pm CT	9.21
 
 TE
 Tyler Warren
@@ -374,7 +374,7 @@ Ceedeez Nutz
 Dylan 0-0
 Capsule
 Trade
-185.76
+186.02
 PROJ LINEUP
 14
 STARTERS
@@ -387,7 +387,7 @@ Brock Purdy
 SF
 Bye 8
 @KC
-	Starter	-	Sun 3:25pm CT	28.21
+	Starter	-	Sun 3:25pm CT	28.26
 
 QB
 Bryce Young
@@ -415,7 +415,7 @@ Kenneth Walker III
 KC
 Bye 5
 SF
-	Starter	-	Sun 3:25pm CT	19.34
+	Starter	-	Sun 3:25pm CT	19.46
 
 WR
 Ja'Marr Chase
@@ -471,7 +471,7 @@ Las Vegas Raiders
 LV
 Bye 13
 TEN
-	Starter	-	Sun 3:05pm CT	5.36
+	Starter	-	Sun 3:05pm CT	5.45
 
 D/ST
 Houston Texans
@@ -484,7 +484,7 @@ jason twede 0-0
 Capsule
 Email
 Trade
-202.70
+202.81
 PROJ LINEUP
 14
 STARTERS
@@ -497,7 +497,7 @@ Justin Herbert
 LAC
 Bye 7
 @MIA
-	Starter	-	Sun 12:00pm CT	27.39
+	Starter	-	Sun 12:00pm CT	27.45
 
 QB
 C.J. Stroud
@@ -532,7 +532,7 @@ Nico Collins
 HOU
 Bye 8
 @PHI
-	Starter	-	Thu 7:15pm CT	13.29
+	Starter	-	Thu 7:15pm CT	13.28
 
 WR
 Zay Flowers
@@ -560,7 +560,7 @@ George Kittle
 SF
 Bye 8
 @KC
-	Starter	-	Sun 3:25pm CT	16.04
+	Starter	-	Sun 3:25pm CT	16.10
 
 K
 Cam Little
@@ -721,7 +721,7 @@ Anthony Ovalle 0-0
 Capsule
 Email
 Trade
-181.48
+181.50
 PROJ LINEUP
 14
 STARTERS
@@ -804,7 +804,7 @@ Eddy Pineiro
 SF
 Bye 8
 @KC
-	Starter	-	Sun 3:25pm CT	7.15
+	Starter	-	Sun 3:25pm CT	7.17
 
 K
 Dominic Zvada
@@ -831,7 +831,7 @@ Damien Gallardo 0-0
 Capsule
 Email
 Trade
-184.43
+184.44
 PROJ LINEUP
 14
 STARTERS
@@ -893,7 +893,7 @@ Pat Freiermuth
 PIT
 Bye 9
 CAR
-	Starter	-	Sun 12:00pm CT	9.08
+	Starter	-	Sun 12:00pm CT	9.09
 
 TE
 T.J. Hockenson
@@ -1053,7 +1053,7 @@ jon karr 0-0
 Capsule
 Email
 Trade
-196.51
+196.58
 PROJ LINEUP
 14
 STARTERS
@@ -1073,7 +1073,7 @@ Patrick Mahomes
 KC
 Bye 5
 SF
-	Starter	-	Sun 3:25pm CT	25.90
+	Starter	-	Sun 3:25pm CT	25.95
 
 RB
 Jahmyr Gibbs
@@ -1108,7 +1108,7 @@ Tetairoa McMillan
 CAR
 Bye 5
 @PIT
-	Starter	-	Sun 12:00pm CT	14.41
+	Starter	-	Sun 12:00pm CT	14.42
 
 WR
 Konata Mumpfield
@@ -1143,7 +1143,7 @@ Justin Tucker
 KC
 Bye 5
 SF
-	Starter	-	Sun 3:25pm CT	7.10
+	Starter	-	Sun 3:25pm CT	7.11
 
 D/ST
 Los Angeles Chargers
@@ -1162,7 +1162,7 @@ Two T's Matt
 Matt Silva 0-0
 Capsule
 Trade
-168.56
+167.78
 PROJ LINEUP
 14
 STARTERS
@@ -1217,7 +1217,7 @@ D.K. Metcalf
 PIT
 Bye 9
 CAR
-	Starter	-	Sun 12:00pm CT	10.19
+	Starter	-	Sun 12:00pm CT	10.26
 
 TE
 Harold Fannin Jr.
@@ -1231,7 +1231,7 @@ Trey McBride
 ARI
 Bye 14
 @NO
-	Starter	-	Sun 12:00pm CT	20.08
+	Starter	-	Sun 12:00pm CT	19.08
 
 TE
 Sam Roush
@@ -1245,7 +1245,7 @@ Cameron Dicker
 LAC
 Bye 7
 @MIA
-	Starter	-	Sun 12:00pm CT	7.79
+	Starter	-	Sun 12:00pm CT	7.94
 
 K
 Spencer Shrader
