@@ -39,14 +39,14 @@ AVG ROSTER
 12.9
 Players per team
 AVG PROJ
-174.42
+173.76
 Starting lineup
 Bitch Mittens
 Mat Karr 0-0
 Capsule
 Email
 Trade
-192.42
+197.03
 PROJ LINEUP
 14
 STARTERS
@@ -66,14 +66,14 @@ Caleb Williams
 CHI
 Bye 10
 GB
-	Starter	-	Fri 12:00pm CT	28.44
+	Starter	-	Fri 12:00pm CT	29.10
 
 RB
 Blake Corum
 LAR
 Bye 11
 @SEA
-	Starter	-	Fri 7:15pm CT	16.18
+	Starter	-	Fri 7:15pm CT	16.36
 
 RB
 Derrick Henry
@@ -87,7 +87,7 @@ Sean Tucker
 TB
 Bye 10
 @ATL
-	Starter	-	Sun 12:00pm CT	13.84
+	Starter	-	Sun 12:00pm CT	17.92
 
 WR
 Jordan Addison
@@ -101,28 +101,28 @@ Jalen Coker
 CAR
 Bye 5
 @PIT
-	Starter	-	Sun 12:00pm CT	10.68
+	Starter	-	Sun 12:00pm CT	10.61
 
 WR
 D.J. Moore
 BUF
 Bye 7
 @DEN
-	Starter	-	Fri 3:30pm CT	12.77
+	Starter	-	Fri 3:30pm CT	12.94
 
 WR
 Rome Odunze
 CHI
 Bye 10
 GB
-	Starter	-	Fri 12:00pm CT	14.00
+	Starter	-	Fri 12:00pm CT	13.67
 
 WR
 Chris Olave
 NO
 Bye 8
 ARI
-	Starter	-	Sun 12:00pm CT	15.63
+	Starter	-	Sun 12:00pm CT	15.61
 
 K
 Ka'imi Fairbairn
@@ -136,7 +136,7 @@ Chad Ryland
 ARI
 Bye 14
 @NO
-	Starter	-	Sun 12:00pm CT	7.06
+	Starter	-	Sun 12:00pm CT	7.00
 
 D/ST
 San Francisco 49ers
@@ -156,7 +156,7 @@ David Garvey 0-0
 Capsule
 Email
 Trade
-183.43
+184.43
 PROJ LINEUP
 14
 STARTERS
@@ -183,14 +183,14 @@ Tyler Allgeier
 ARI
 Bye 14
 @NO
-	Starter	-	Sun 12:00pm CT	11.22
+	Starter	-	Sun 12:00pm CT	11.10
 
 RB
 Chase Brown
 CIN
 Bye 6
 @IND
-	Starter	Q	Sat 3:30pm CT	12.34
+	Starter	Q	Sat 3:30pm CT	13.70
 
 RB
 Christian McCaffrey
@@ -204,7 +204,7 @@ Stefon Diggs
 WAS
 Bye 7
 @MIN
-	Starter	Q	Sat 7:00pm CT	11.10
+	Starter	Q	Sat 7:00pm CT	11.08
 
 WR
 Harrison Wallace III
@@ -218,21 +218,21 @@ Jameson Williams
 DET
 Bye 6
 NYG
-	Starter	-	Mon 7:15pm CT	13.85
+	Starter	-	Mon 7:15pm CT	13.90
 
 TE
 Tommy Tremble
 CAR
 Bye 5
 @PIT
-	Starter	-	Sun 12:00pm CT	9.21
+	Starter	-	Sun 12:00pm CT	9.20
 
 TE
 Tyler Warren
 IND
 Bye 13
 CIN
-	Starter	-	Sat 3:30pm CT	13.64
+	Starter	-	Sat 3:30pm CT	13.39
 
 K
 Tyler Bass
@@ -265,7 +265,7 @@ Can't stanzus
 Andy Midkiff 0-0
 Capsule
 Trade
-212.01
+213.50
 PROJ LINEUP
 14
 STARTERS
@@ -278,28 +278,28 @@ Jordan Love
 GB
 Bye 11
 @CHI
-	Starter	-	Fri 12:00pm CT	29.04
+	Starter	-	Fri 12:00pm CT	28.75
 
 QB
 Cam Ward
 TEN
 Bye 9
 @LV
-	Starter	-	Sun 3:05pm CT	29.39
+	Starter	-	Sun 3:05pm CT	29.34
 
 RB
 Jonah Coleman
 DEN
 Bye 10
 BUF
-	Starter	-	Fri 3:30pm CT	15.62
+	Starter	-	Fri 3:30pm CT	15.68
 
 RB
 Josh Jacobs
 GB
 Bye 11
 @CHI
-	Starter	Q	Fri 12:00pm CT	15.44
+	Starter	Q	Fri 12:00pm CT	16.68
 
 RB
 Bijan Robinson
@@ -313,49 +313,49 @@ KC Concepcion
 CLE
 Bye 11
 @BAL
-	Starter	-	Sun 12:00pm CT	10.16
+	Starter	Q	Sun 12:00pm CT	10.09
 
 WR
 Drake London
 ATL
 Bye 11
 TB
-	Starter	Q	Sun 12:00pm CT	13.96
+	Starter	Q	Sun 12:00pm CT	13.93
 
 WR
 Malik Nabers
 NYG
 Bye 8
 @DET
-	Starter	-	Mon 7:15pm CT	15.08
+	Starter	-	Mon 7:15pm CT	15.27
 
 WR
 Parker Washington
 JAX
 Bye 7
 @DAL
-	Starter	-	Sun 7:20pm CT	16.38
+	Starter	P	Sun 7:20pm CT	16.72
 
 TE
 Brock Bowers
 LV
 Bye 13
 TEN
-	Starter	-	Sun 3:05pm CT	19.18
+	Starter	Q	Sun 3:05pm CT	19.06
 
 K
 Brandon Aubrey
 DAL
 Bye 14
 JAX
-	Starter	-	Sun 7:20pm CT	8.52
+	Starter	-	Sun 7:20pm CT	8.53
 
 K
 Jason Sanders
 NYJ
 Bye 13
 NE
-	Starter	-	Sun 12:00pm CT	8.53
+	Starter	-	Sun 12:00pm CT	8.62
 
 D/ST
 New England Patriots
@@ -369,12 +369,12 @@ Baltimore Ravens
 BAL
 Bye 13
 CLE
-	Starter	-	Sun 12:00pm CT	5.36
+	Starter	-	Sun 12:00pm CT	5.48
 Ceedeez Nutz
 Dylan 0-0
 Capsule
 Trade
-186.02
+185.30
 PROJ LINEUP
 14
 STARTERS
@@ -394,21 +394,21 @@ Bryce Young
 CAR
 Bye 5
 @PIT
-	Starter	-	Sun 12:00pm CT	25.15
+	Starter	P	Sun 12:00pm CT	25.10
 
 RB
 Omarion Hampton
 LAC
 Bye 7
 @MIA
-	Starter	-	Sun 12:00pm CT	14.18
+	Starter	-	Sun 12:00pm CT	14.24
 
 RB
 Cam Skattebo
 NYG
 Bye 8
 @DET
-	Starter	-	Mon 7:15pm CT	13.30
+	Starter	-	Mon 7:15pm CT	12.30
 
 RB
 Kenneth Walker III
@@ -422,7 +422,7 @@ Ja'Marr Chase
 CIN
 Bye 6
 @IND
-	Starter	-	Sat 3:30pm CT	20.77
+	Starter	-	Sat 3:30pm CT	20.73
 
 WR
 Josh Downs
@@ -436,21 +436,21 @@ Mike Evans
 SF
 Bye 8
 @KC
-	Starter	Q	Sun 3:25pm CT	11.95
+	Starter	Q	Sun 3:25pm CT	11.98
 
 WR
 Ladd McConkey
 LAC
 Bye 7
 @MIA
-	Starter	-	Sun 12:00pm CT	13.08
+	Starter	-	Sun 12:00pm CT	13.30
 
 WR
 Khalil Shakir
 BUF
 Bye 7
 @DEN
-	Starter	-	Fri 3:30pm CT	12.03
+	Starter	-	Fri 3:30pm CT	12.12
 
 K
 Chris Boswell
@@ -478,13 +478,13 @@ Houston Texans
 HOU
 Bye 8
 @PHI
-	Starter	-	Thu 7:15pm CT	5.85
+	Starter	-	Thu 7:15pm CT	5.82
 Drunk at the Draft
 jason twede 0-0
 Capsule
 Email
 Trade
-202.81
+202.23
 PROJ LINEUP
 14
 STARTERS
@@ -497,21 +497,21 @@ Justin Herbert
 LAC
 Bye 7
 @MIA
-	Starter	-	Sun 12:00pm CT	27.45
+	Starter	-	Sun 12:00pm CT	27.27
 
 QB
 C.J. Stroud
 HOU
 Bye 8
 @PHI
-	Starter	-	Thu 7:15pm CT	26.75
+	Starter	-	Thu 7:15pm CT	26.45
 
 RB
 Travis Etienne
 NO
 Bye 8
 ARI
-	Starter	-	Sun 12:00pm CT	14.42
+	Starter	-	Sun 12:00pm CT	14.54
 
 RB
 Justice Hill
@@ -532,56 +532,56 @@ Nico Collins
 HOU
 Bye 8
 @PHI
-	Starter	-	Thu 7:15pm CT	13.28
+	Starter	-	Thu 7:15pm CT	13.30
 
 WR
 Zay Flowers
 BAL
 Bye 13
 CLE
-	Starter	-	Sun 12:00pm CT	14.96
+	Starter	-	Sun 12:00pm CT	14.89
 
 WR
 Christian Watson
 GB
 Bye 11
 @CHI
-	Starter	Q	Fri 12:00pm CT	16.48
+	Starter	Q	Fri 12:00pm CT	16.28
 
 WR
 Garrett Wilson
 NYJ
 Bye 13
 NE
-	Starter	-	Sun 12:00pm CT	14.11
+	Starter	-	Sun 12:00pm CT	14.17
 
 TE
 George Kittle
 SF
 Bye 8
 @KC
-	Starter	-	Sun 3:25pm CT	16.10
+	Starter	-	Sun 3:25pm CT	16.05
 
 K
 Cam Little
 JAX
 Bye 7
 @DAL
-	Starter	-	Sun 7:20pm CT	10.17
+	Starter	-	Sun 7:20pm CT	10.26
 
 K
 Will Reichard
 MIN
 Bye 6
 WAS
-	Starter	-	Sat 7:00pm CT	8.65
+	Starter	-	Sat 7:00pm CT	8.67
 
 D/ST
 Green Bay Packers
 GB
 Bye 11
 @CHI
-	Starter	-	Fri 12:00pm CT	5.78
+	Starter	-	Fri 12:00pm CT	5.69
 
 D/ST
 Minnesota Vikings
@@ -604,7 +604,7 @@ ELEVE11s
 Jason Lucas 0-0
 Capsule
 Trade
-176.14
+164.96
 PROJ LINEUP
 14
 STARTERS
@@ -617,7 +617,7 @@ Baker Mayfield
 TB
 Bye 10
 @ATL
-	Starter	-	Sun 12:00pm CT	25.87
+	Starter	-	Sun 12:00pm CT	25.92
 
 QB
 Shedeur Sanders
@@ -631,7 +631,7 @@ Saquon Barkley
 PHI
 Bye 10
 HOU
-	Starter	Q	Thu 7:15pm CT	11.46
+	Starter	IR	Thu 7:15pm CT	0.00
 
 RB
 James Cook
@@ -652,35 +652,35 @@ Luther Burden III
 CHI
 Bye 10
 GB
-	Starter	-	Fri 12:00pm CT	13.23
+	Starter	-	Fri 12:00pm CT	12.97
 
 WR
 Malachi Fields
 NYG
 Bye 8
 @DET
-	Starter	-	Mon 7:15pm CT	7.51
+	Starter	-	Mon 7:15pm CT	7.67
 
 WR
 Ted Hurst
 TB
 Bye 10
 @ATL
-	Starter	-	Sun 12:00pm CT	8.60
+	Starter	-	Sun 12:00pm CT	8.76
 
 WR
 CeeDee Lamb
 DAL
 Bye 14
 JAX
-	Starter	-	Sun 7:20pm CT	19.23
+	Starter	-	Sun 7:20pm CT	19.41
 
 WR
 Xavier Restrepo
 TEN
 Bye 9
 @LV
-	Starter	-	Sun 3:05pm CT	9.24
+	Starter	-	Sun 3:05pm CT	9.23
 
 K
 Ryan Fitzgerald
@@ -721,7 +721,7 @@ Anthony Ovalle 0-0
 Capsule
 Email
 Trade
-181.50
+181.73
 PROJ LINEUP
 14
 STARTERS
@@ -734,14 +734,14 @@ Jayden Daniels
 WAS
 Bye 7
 @MIN
-	Starter	P	Sat 7:00pm CT	23.00
+	Starter	-	Sat 7:00pm CT	23.00
 
 QB
 Matthew Stafford
 LAR
 Bye 11
 @SEA
-	Starter	P	Fri 7:15pm CT	19.50
+	Starter	-	Fri 7:15pm CT	19.75
 
 RB
 Breece Hall
@@ -755,21 +755,21 @@ Chuba Hubbard
 CAR
 Bye 5
 @PIT
-	Starter	-	Sun 12:00pm CT	19.94
+	Starter	-	Sun 12:00pm CT	20.00
 
 RB
 Bhayshul Tuten
 JAX
 Bye 7
 @DAL
-	Starter	Q	Sun 7:20pm CT	17.70
+	Starter	Q	Sun 7:20pm CT	17.52
 
 WR
 Rashee Rice
 KC
 Bye 5
 SF
-	Starter	-	Sun 3:25pm CT	10.70
+	Starter	P	Sun 3:25pm CT	10.62
 
 WR
 Jaxon Smith-Njigba
@@ -783,14 +783,14 @@ Sam LaPorta
 DET
 Bye 6
 NYG
-	Starter	-	Mon 7:15pm CT	11.73
+	Starter	-	Mon 7:15pm CT	11.93
 
 TE
 Isaiah Likely
 NYG
 Bye 8
 @DET
-	Starter	-	Mon 7:15pm CT	15.14
+	Starter	-	Mon 7:15pm CT	15.13
 
 TE
 Cade Otton
@@ -804,7 +804,7 @@ Eddy Pineiro
 SF
 Bye 8
 @KC
-	Starter	-	Sun 3:25pm CT	7.17
+	Starter	-	Sun 3:25pm CT	7.15
 
 K
 Dominic Zvada
@@ -831,7 +831,7 @@ Damien Gallardo 0-0
 Capsule
 Email
 Trade
-184.44
+184.43
 PROJ LINEUP
 14
 STARTERS
@@ -865,49 +865,49 @@ Rhamondre Stevenson
 NE
 Bye 11
 @NYJ
-	Starter	-	Sun 12:00pm CT	15.48
+	Starter	Q	Sun 12:00pm CT	15.36
 
 RB
 D'Andre Swift
 CHI
 Bye 10
 GB
-	Starter	Q	Fri 12:00pm CT	14.92
+	Starter	Q	Fri 12:00pm CT	15.98
 
 WR
 George Pickens
 DAL
 Bye 14
 JAX
-	Starter	-	Sun 7:20pm CT	14.66
+	Starter	-	Sun 7:20pm CT	14.90
 
 WR
 Deebo Samuel
 SF
 Bye 8
 @KC
-	Starter	Q	Sun 3:25pm CT	9.67
+	Starter	Q	Sun 3:25pm CT	9.70
 
 TE
 Pat Freiermuth
 PIT
 Bye 9
 CAR
-	Starter	-	Sun 12:00pm CT	9.09
+	Starter	Q	Sun 12:00pm CT	9.05
 
 TE
 T.J. Hockenson
 MIN
 Bye 6
 WAS
-	Starter	Q	Sat 7:00pm CT	14.44
+	Starter	Q	Sat 7:00pm CT	13.33
 
 TE
 Dalton Kincaid
 BUF
 Bye 7
 @DEN
-	Starter	-	Fri 3:30pm CT	9.99
+	Starter	-	Fri 3:30pm CT	9.94
 
 K
 Jake Bates
@@ -921,7 +921,7 @@ Jake Elliott
 PHI
 Bye 10
 HOU
-	Starter	-	Thu 7:15pm CT	5.53
+	Starter	-	Thu 7:15pm CT	5.50
 
 D/ST
 Cleveland Browns
@@ -943,7 +943,7 @@ Add/Drop
 Capsule
 Email
 Trade
-209.97
+207.22
 PROJ LINEUP
 14
 STARTERS
@@ -963,14 +963,14 @@ Dak Prescott
 DAL
 Bye 14
 JAX
-	Starter	-	Sun 7:20pm CT	27.88
+	Starter	-	Sun 7:20pm CT	28.04
 
 RB
 Zach Charbonnet
 SEA
 Bye 11
 LAR
-	Starter	Q	Fri 7:15pm CT	12.82
+	Starter	Q	Fri 7:15pm CT	8.86
 
 RB
 Tony Pollard
@@ -984,42 +984,42 @@ Javonte Williams
 DAL
 Bye 14
 JAX
-	Starter	-	Sun 7:20pm CT	15.28
+	Starter	-	Sun 7:20pm CT	15.34
 
 WR
 Pat Bryant
 DEN
 Bye 10
 BUF
-	Starter	-	Fri 3:30pm CT	11.60
+	Starter	-	Fri 3:30pm CT	13.02
 
 WR
 Matthew Golden
 GB
 Bye 11
 @CHI
-	Starter	-	Fri 12:00pm CT	15.96
+	Starter	-	Fri 12:00pm CT	15.93
 
 WR
 Justin Jefferson
 MIN
 Bye 6
 WAS
-	Starter	-	Sat 7:00pm CT	17.74
+	Starter	-	Sat 7:00pm CT	17.66
 
 WR
 Amon-Ra St. Brown
 DET
 Bye 6
 NYG
-	Starter	Q	Mon 7:15pm CT	18.27
+	Starter	Q	Mon 7:15pm CT	17.92
 
 WR
 Carnell Tate
 TEN
 Bye 9
 @LV
-	Starter	Q	Sun 3:05pm CT	13.43
+	Starter	Q	Sun 3:05pm CT	13.46
 
 K
 Matt Gay
@@ -1053,7 +1053,7 @@ jon karr 0-0
 Capsule
 Email
 Trade
-196.58
+199.73
 PROJ LINEUP
 14
 STARTERS
@@ -1066,14 +1066,14 @@ Joe Burrow
 CIN
 Bye 6
 @IND
-	Starter	Q	Sat 3:30pm CT	31.29
+	Starter	Q	Sat 3:30pm CT	31.40
 
 QB
 Patrick Mahomes
 KC
 Bye 5
 SF
-	Starter	-	Sun 3:25pm CT	25.95
+	Starter	P	Sun 3:25pm CT	25.95
 
 RB
 Jahmyr Gibbs
@@ -1094,63 +1094,63 @@ Kyren Williams
 LAR
 Bye 11
 @SEA
-	Starter	-	Fri 7:15pm CT	9.58
+	Starter	-	Fri 7:15pm CT	8.52
 
 WR
 Tee Higgins
 CIN
 Bye 6
 @IND
-	Starter	-	Sat 3:30pm CT	16.36
+	Starter	-	Sat 3:30pm CT	16.43
 
 WR
 Tetairoa McMillan
 CAR
 Bye 5
 @PIT
-	Starter	-	Sun 12:00pm CT	14.42
+	Starter	-	Sun 12:00pm CT	14.41
 
 WR
 Konata Mumpfield
 LAR
 Bye 11
 @SEA
-	Starter	-	Fri 7:15pm CT	6.52
+	Starter	-	Fri 7:15pm CT	10.57
 
 WR
 Jaylen Waddle
 DEN
 Bye 10
 BUF
-	Starter	-	Fri 3:30pm CT	10.24
+	Starter	-	Fri 3:30pm CT	10.22
 
 TE
 Travis Kelce
 KC
 Bye 5
 SF
-	Starter	-	Sun 3:25pm CT	14.72
+	Starter	-	Sun 3:25pm CT	14.83
 
 K
 Evan McPherson
 CIN
 Bye 6
 @IND
-	Starter	-	Sat 3:30pm CT	8.50
+	Starter	-	Sat 3:30pm CT	8.51
 
 K
 Justin Tucker
 KC
 Bye 5
 SF
-	Starter	-	Sun 3:25pm CT	7.11
+	Starter	-	Sun 3:25pm CT	7.08
 
 D/ST
 Los Angeles Chargers
 LAC
 Bye 7
 @MIA
-	Starter	-	Sun 12:00pm CT	6.14
+	Starter	-	Sun 12:00pm CT	6.05
 
 D/ST
 Kansas City Chiefs
@@ -1162,7 +1162,7 @@ Two T's Matt
 Matt Silva 0-0
 Capsule
 Trade
-167.78
+164.59
 PROJ LINEUP
 14
 STARTERS
@@ -1196,7 +1196,7 @@ Samaje Perine
 CIN
 Bye 6
 @IND
-	Starter	Q	Sat 3:30pm CT	10.10
+	Starter	Q	Sat 3:30pm CT	7.80
 
 RB
 Raheim Sanders
@@ -1210,35 +1210,35 @@ Emeka Egbuka
 TB
 Bye 10
 @ATL
-	Starter	-	Sun 12:00pm CT	9.82
+	Starter	-	Sun 12:00pm CT	9.80
 
 WR
 D.K. Metcalf
 PIT
 Bye 9
 CAR
-	Starter	-	Sun 12:00pm CT	10.26
+	Starter	-	Sun 12:00pm CT	10.22
 
 TE
 Harold Fannin Jr.
 CLE
 Bye 11
 @BAL
-	Starter	-	Sun 12:00pm CT	15.36
+	Starter	-	Sun 12:00pm CT	15.41
 
 TE
 Trey McBride
 ARI
 Bye 14
 @NO
-	Starter	-	Sun 12:00pm CT	19.08
+	Starter	-	Sun 12:00pm CT	20.08
 
 TE
 Sam Roush
 CHI
 Bye 10
 GB
-	Starter	-	Fri 12:00pm CT	4.88
+	Starter	-	Fri 12:00pm CT	3.01
 
 K
 Cameron Dicker
