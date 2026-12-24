@@ -1,8 +1,8 @@
 15434	Jared Goff	DET	QB
 18562	Tommy DeVito	NE	QB
 18587	J.J. McCarthy	NYG	QB
-14324	Geno Smith	NYJ	QB
 19477	Carson Beck	ARI	QB
+14324	Geno Smith	NYJ	QB
 17845	Malik Willis	MIA	QB
 19097	Quinn Ewers	JAX	QB
 19098	Will Howard	PIT	QB
@@ -15,13 +15,12 @@
 19107	Ollie Gordon II	MIA	RB
 18605	Braelon Allen	NYJ	RB
 19169	Kyle Monangai	CHI	RB
-18530	Emanuel Wilson	SEA	RB
-18163	Jordan Mason	MIN	RB
-19559	Caleb Douglas	MIA	WR
-19127	Elic Ayomanor	TEN	WR
 19141	Colston Loveland	CHI	TE
-17335	Juwan Johnson	NO	TE
+19559	Caleb Douglas	MIA	WR
+18163	Jordan Mason	MIN	RB
+19127	Elic Ayomanor	TEN	WR
 18234	Tank Bigsby	PHI	RB
+17335	Juwan Johnson	NO	TE
 16866	Jakobi Meyers	JAX	WR
 15493	Hunter Henry	NE	TE
 17274	Rico Dowdle	PIT	RB
@@ -31,14 +30,15 @@
 19534	Denzel Boston	CLE	WR
 17394	Kyle Pitts	ATL	TE
 18247	Quentin Johnston	LAC	WR
+17048	Colby Parkinson	LAR	TE
 19480	Jalon Daniels	TB	QB
 19143	Gunnar Helm	TEN	TE
-17048	Colby Parkinson	LAR	TE
 19106	Quinshon Judkins	CLE	RB
+17896	Romeo Doubs	NE	WR
+17858	Zach Charbonnet	SEA	RB
+15985	Mack Hollins	NE	WR
 16226	Dallas Goedert	PHI	TE
 16346	Dalton Schultz	HOU	TE
-17896	Romeo Doubs	NE	WR
-15985	Mack Hollins	NE	WR
 19531	Jordyn Tyson	NO	WR
 18689	Ryan Flournoy	DAL	WR
 17935	Chigoziem Okonkwo	WAS	TE
@@ -48,15 +48,15 @@
 19145	Mason Taylor	NYJ	TE
 18661	AJ Barner	SEA	TE
 19566	Reggie Virgil	ARI	WR
-18621	Marvin Harrison Jr.	HOU	WR
 19539	Omar Cooper Jr.	NYJ	WR
 16228	Mike Gesicki	CIN	TE
 19110	RJ Harvey	DEN	RB
-18265	Xavier Hutchinson	HOU	WR
+18621	Marvin Harrison Jr.	HOU	WR
+15496	Tyler Higbee	LAR	TE
 14361	Keenan Allen	SF	WR
+18265	Xavier Hutchinson	HOU	WR
 18629	Adonai Mitchell	NYJ	WR
 15464	Laquon Treadwell	IND	WR
-15496	Tyler Higbee	LAR	TE
 19465	Kedon Slovis	ARI	QB
 14968	Cairo Santos	CHI	K
 15868	David Njoku	LAC	TE
@@ -65,38 +65,37 @@
 19468	Charlie Smyth	NO	K
 16895	Joey Slye	TEN	K
 18600	Audric Estime	NO	RB
-17884	Jahan Dotson	ATL	WR
-19123	Tre Harris	LAC	WR
 18862	Devaughn Vele	NO	WR
+19123	Tre Harris	LAC	WR
+17884	Jahan Dotson	ATL	WR
 19598	Eli Raridon	NE	TE
-16939	Chase McLaughlin	TB	K
 19134	Savion Williams	GB	WR
-19533	Makai Lemon	PHI	WR
-17397	Jake Ferguson	DAL	TE
+16939	Chase McLaughlin	TB	K
 18692	Tyrone Tracy Jr.	NYG	RB
 19537	Chris Bell	MIA	WR
 18684	Anthony Gould	IND	WR
+19533	Makai Lemon	PHI	WR
+15973	Jonnu Smith	GB	TE
 19506	Mike Washington Jr.	LV	RB
 15284	Darren Waller	CAR	TE
 19540	Ja'Kobi Lane	BAL	WR
-129	New Orleans Saints	NO	Defense/Sp Team
 15854	Cooper Kupp	SEA	WR
 17865	Brian Robinson Jr.	ATL	RB
 19538	Germie Bernard	PIT	WR
 16225	Mark Andrews	BAL	TE
 19337	Tyler Loop	BAL	K
+17018	A.J. Dillon	PHI	RB
 94	Detroit Lions	DET	Defense/Sp Team
 19791	Trey Smack	GB	K
 16976	Kalif Raymond	CHI	WR
 14990	Brandon McManus	LAR	K
 18259	Tank Dell	HOU	WR
 16206	Calvin Ridley	TEN	WR
-15973	Jonnu Smith	GB	TE
 16372	Daniel Carlson	MIA	K
 18628	Keon Coleman	BUF	WR
 17748	Riley Patterson	WAS	K
-19562	Josh Cameron	JAX	WR
 19632	Kaelon Black	SF	RB
+19562	Josh Cameron	JAX	WR
 18670	Brevyn Spann-Ford	DAL	TE
 19501	Seth McGowan	IND	RB
 19557	Kevin Coleman Jr.	MIA	WR
@@ -110,14 +109,14 @@
 19156	Dylan Sampson	CLE	RB
 44	Arizona Cardinals	ARI	Defense/Sp Team
 18371	Jake Moody	ATL	K
+59	Buffalo Bills	BUF	Defense/Sp Team
 119	Miami Dolphins	MIA	Defense/Sp Team
 16966	Stephen Carlson	CHI	TE
 18274	Darnell Washington	PIT	TE
-19545	Zachariah Branch	ATL	WR
 19133	Jack Bech	LV	WR
+19545	Zachariah Branch	ATL	WR
 15867	Evan Engram	DEN	TE
 17546	Noah Gray	KC	TE
-17018	A.J. Dillon	PHI	RB
 104	Indianapolis Colts	IND	Defense/Sp Team
 18603	Jaylen Wright	MIA	RB
 18624	Brian Thomas Jr.	JAX	WR
@@ -126,57 +125,57 @@
 13586	Andy Dalton	ATL	QB
 19184	Isaac TeSlaa	DET	WR
 16582	Noah Fant	NO	TE
+15877	Chris Godwin	TB	WR
 15842	Alvin Kamara	NO	RB
 18095	Jalen Nailor	LV	WR
 17398	Charlie Kolar	LAC	TE
-15877	Chris Godwin	TB	WR
 18636	Jalen McMillan	TB	WR
 18269	Elijah Higgins	ARI	TE
 19615	Matthew Hibner	BAL	TE
 18257	Andrei Iosivas	CIN	WR
 19762	Cyrus Allen	KC	WR
+19135	Tez Johnson	TB	WR
 16665	Drew Sample	CIN	TE
+19541	CJ Daniels	LAR	WR
 18531	Chris Brooks	GB	RB
 18620	Josh Williams	TB	RB
-18596	Jonathon Brooks	CAR	RB
 16108	Austin Ekeler	WAS	RB
-19541	CJ Daniels	LAR	WR
-19135	Tez Johnson	TB	WR
+18596	Jonathon Brooks	CAR	RB
 19596	Josh Cuevas	BAL	TE
 19149	Mitchell Evans	CAR	TE
 16857	Ashton Dulin	IND	WR
-16624	Dawson Knox	BUF	TE
 18638	Roman Wilson	PIT	WR
 139	New York Giants	NYG	Defense/Sp Team
 18160	Jashaun Corbin	DAL	RB
 18599	Bucky Irving	TB	RB
+16624	Dawson Knox	BUF	TE
 18208	Rashid Shaheed	SEA	WR
 19146	Oronde Gadsden II	LAC	TE
 17021	Michael Pittman Jr.	PIT	WR
-17400	Elijah Moore	PHI	WR
 17563	Simi Fehoko	ARI	WR
+17400	Elijah Moore	PHI	WR
 17898	John Metchie III	CAR	WR
 19546	Deion Burks	IND	WR
 17184	Darnell Mooney	NYG	WR
 17921	Chris Rodriguez Jr.	JAX	RB
 17934	Daniel Bellinger	TEN	TE
+17383	Tutu Atwell	LAR	WR
 19590	Max Klare	LAR	TE
 18291	Kayshon Boutte	HOU	WR
 17888	Jalen Tolbert	MIA	WR
-17383	Tutu Atwell	LAR	WR
 18227	Aidan O'Connell	LV	QB
-17860	Rachaad White	WAS	RB
-17363	Michael Carter	TEN	RB
 19108	Corey Kiner	NE	RB
+17363	Michael Carter	TEN	RB
+17860	Rachaad White	WAS	RB
 18293	Keaton Mitchell	LAC	RB
-15435	Carson Wentz	MIN	QB
 17047	Adam Trautman	DEN	TE
+15435	Carson Wentz	MIN	QB
 18625	Troy Franklin	DEN	WR
 19604	Nate Boerkircher	JAX	TE
 15494	Austin Hooper	ATL	TE
-19589	Eli Stowers	PHI	TE
 19591	Jack Endries	CIN	TE
 18279	Luke Schoonmaker	DAL	TE
+19589	Eli Stowers	PHI	TE
 14320	Zach Ertz	PHI	TE
 19174	Kyle Williams	NE	WR
 17740	Brock Wright	DET	TE
@@ -184,42 +183,42 @@
 19414	Xavier Smith	LAR	WR
 18664	Ben Sinnott	WAS	TE
 17947	Samori Toure	IND	WR
+19555	Zavion Thomas	CHI	WR
 19837	Dohnte Meyers	CIN	WR
 18260	Marvin Mims Jr.	DEN	WR
 19455	Myles Price	MIN	WR
-17929	Jeremy Ruckert	NYJ	TE
 19603	Oscar Delp	NO	TE
-19555	Zavion Thomas	CHI	WR
+17929	Jeremy Ruckert	NYJ	TE
 17532	Luke Farrell	SF	TE
+17037	Van Jefferson	WAS	WR
 16596	Foster Moreau	HOU	TE
 17351	Mac Jones	SF	QB
-19104	Kaleb Johnson	GB	RB
-19503	Kaytron Allen	MIA	RB
 16882	Craig Reynolds	TB	RB
-16569	Devin Singletary	NYG	RB
-17405	Khalil Herbert	ATL	RB
-18149	Isiah Pacheco	DET	RB
-18602	MarShawn Lloyd	GB	RB
-19421	Nathan Carter	KC	RB
-17864	Zonovan Knight	ARI	RB
-16775	Ty Johnson	BUF	RB
-18786	Sione Vaki	DET	RB
-18601	Ray Davis	BUF	RB
 19119	DJ Giddens	IND	RB
-19502	Nicholas Singleton	TEN	RB
+18786	Sione Vaki	DET	RB
+18149	Isiah Pacheco	DET	RB
+16569	Devin Singletary	NYG	RB
 15068	Ameer Abdullah	JAX	RB
+19421	Nathan Carter	KC	RB
+19104	Kaleb Johnson	GB	RB
+17864	Zonovan Knight	ARI	RB
+18601	Ray Davis	BUF	RB
+18602	MarShawn Lloyd	GB	RB
+19503	Kaytron Allen	MIA	RB
+17405	Khalil Herbert	ATL	RB
 18516	Emari Demercado	HOU	RB
+16775	Ty Johnson	BUF	RB
+19502	Nicholas Singleton	TEN	RB
 18662	Theo Johnson	NYG	TE
 19129	Tai Felton	MIN	WR
 17200	Charlie Woerner	ATL	TE
 15488	Demarcus Robinson	SF	WR
-17037	Van Jefferson	WAS	WR
 16232	Ian Thomas	LV	TE
 19065	Blake Whiteheart	CLE	TE
-18169	KaVontae Turpin	DAL	WR
-19303	Jordan Watkins	SF	WR
-19096	Kyle McCord	MIA	QB
 17945	Bo Melton	GB	WR
+19303	Jordan Watkins	SF	WR
+18169	KaVontae Turpin	DAL	WR
+19096	Kyle McCord	MIA	QB
 19754	Tanner Koziol	JAX	TE
 19536	Elijah Sarratt	BAL	WR
 17883	Treylon Burks	WAS	WR
@@ -231,11 +230,12 @@
 17948	Velus Jones Jr.	SEA	WR
 16080	Harrison Butker	KC	K
 19021	Tyrell Shavers	BUF	WR
-19848	Chris Blair	ATL	WR
 17187	K.J. Osborn	TEN	WR
 17377	Tylan Wallace	CLE	WR
 19424	Brycen Tremayne	CAR	WR
 19179	Efton Chism III	NE	WR
+19574	Colbie Young	CIN	WR
+19848	Chris Blair	ATL	WR
 18395	Derius Davis	LAC	WR
 19125	Isaiah Bond	CLE	WR
 19034	Nate Adkins	DEN	TE
@@ -248,973 +248,972 @@
 19750	Max Bredeson	MIN	TE
 17326	Johnny Mundt	PHI	TE
 15892	Pharaoh Brown	IND	TE
-16956	Olamide Zaccheaus	ATL	WR
 18660	Cade Stover	HOU	TE
-19574	Colbie Young	CIN	WR
 19199	Jake Briningstool	KC	TE
 17943	Grant Calcaterra	PHI	TE
+16956	Olamide Zaccheaus	ATL	WR
 17639	Quintin Morris	JAX	TE
-18431	Payne Durham	TB	TE
 17479	Hunter Long	ARI	TE
+18431	Payne Durham	TB	TE
 17914	James Mitchell	DAL	TE
 18546	Britain Covey	PHI	WR
 19854	Cody White	MIN	WR
 19181	Dont'e Thornton Jr.	LV	WR
 19469	Hayden Rucci	PHI	TE
+19561	J. Michael Sturdivant	GB	WR
 14705	Brandin Cooks	SF	WR
 19201	Thomas Fidone II	NYG	TE
 17023	Devin Duvernay	BAL	WR
-18659	Ja'Tavion Sanders	CAR	TE
 15049	Chris Manhertz	NYG	TE
+18659	Ja'Tavion Sanders	CAR	TE
 19816	Carsen Ryan	CLE	TE
+19593	Justin Joly	MIA	TE
 18550	Mitchell Tinsley	CIN	WR
-19561	J. Michael Sturdivant	GB	WR
 19758	Riley Nowakowski	PIT	TE
 18641	Malachi Corley	CLE	WR
-17952	Skyy Moore	GB	WR
 19849	Jeshaun Jones	MIN	WR
 19422	Jahdae Walker	CHI	WR
-17045	Harrison Bryant	IND	TE
-19593	Justin Joly	MIA	TE
+17952	Skyy Moore	GB	WR
 16545	Robert Tonyan	PIT	TE
 18127	Nick Muse	ATL	TE
 19405	Colson Yankoff	WAS	TE
 19607	Dallen Bentley	DEN	TE
 18541	Xavier Gipson	NYG	WR
 19551	Bryce Lance	NO	WR
-17937	Cameron Latu	NE	TE
 17516	Kylen Granson	TEN	TE
+17396	Brevin Jordan	HOU	TE
+17937	Cameron Latu	NE	TE
 18132	Dareke Young	LV	WR
 19846	Andrew Armstrong	KC	WR
 18872	Devin Culp	MIN	TE
-19070	David Martin-Robinson	TEN	TE
 19613	Tanner Arkin	GB	TE
+19070	David Martin-Robinson	TEN	TE
 15495	Nick Vannett	BAL	TE
 17912	Jelani Woods	NYJ	TE
 18118	Ko Kieft	TB	TE
 16868	Greg Dortch	BUF	WR
 16516	Tim Patrick	NYJ	WR
 18264	Cedric Tillman	NO	WR
-19773	Malik Benson	LV	WR
 19852	Tay Martin	DET	WR
-17396	Brevin Jordan	HOU	TE
+19773	Malik Benson	LV	WR
 18254	Jalin Hyatt	NYG	WR
 19779	CJ Williams	JAX	WR
+17045	Harrison Bryant	IND	TE
+16993	Jalen Reagor	MIA	WR
 19840	Camden Brown	DAL	WR
 19185	Theo Wease Jr.	LAC	WR
-16993	Jalen Reagor	MIA	WR
 18513	Nikko Remigio	HOU	WR
 19544	Skyler Bell	BUF	WR
-17724	Jack Stoll	LAR	TE
 17940	Brayden Willis	SF	TE
-19565	Dillon Bell	CLE	WR
-18642	Jacob Cowing	SF	WR
+17724	Jack Stoll	LAR	TE
 18172	Irvin Charles	SEA	WR
+19565	Dillon Bell	CLE	WR
 19719	Kaden Wetjen	PIT	WR
-15670	Jeff Driskel	WAS	QB
-18583	Drake Maye	NE	QB
-16788	Trace McSorley	WAS	QB
-19830	Brendan Sorsby		?
-19099	Dillon Gabriel	CLE	QB
-17705	Shane Buechele	IND	QB
-15828	Mitchell Trubisky	TEN	QB
-17844	Kenny Pickett	CAR	QB
-17236	Ben DiNucci	DEN	QB
-15893	Joshua Dobbs	DET	QB
-17598	Sam Ehlinger	DEN	QB
-16902	David Blough	DET	QB
-19829	Haynes King	CAR	QB
-17349	Zach Wilson	NO	QB
-15652	Nate Sudfeld		?
-19033	Adrian Martinez	SEA	QB
-18590	Jordan Travis	NYJ	QB
-16768	Gardner Minshew II	ARI	QB
-19488	Jake Retzlaff	SEA	QB
-14202	Case Keenum	CHI	QB
-19484	Taylen Green	CLE	QB
-19360	Cam Miller	GB	QB
-18591	Joe Milton III	PHI	QB
-14678	A.J. McCarron		?
-18289	Chase Garbers	LV	QB
-19163	Donovan Smith		?
-19094	Jalen Milroe	SEA	QB
-19836	Jack Strand	ATL	QB
-19162	Will Rogers		?
-17348	Justin Fields	KC	QB
-14673	Teddy Bridgewater	DET	QB
-19847	Joe Fagnano	BAL	QB
-19491	Behren Morton	NE	QB
-7042	Tom Brady		?
-17356	Tanner Morgan	MIN	QB
-19025	Jack Plummer	CAR	QB
-19483	Sawyer Robertson	LV	QB
-19160	Seth Henigan	IND	QB
-18594	Devin Leary	BAL	QB
-19490	Athan Kaliakmanis	WAS	QB
-19052	Jason Bean	IND	QB
-17357	Kellen Mond	NO	QB
-17352	Kyle Trask	DAL	QB
-17350	Trey Lance	LAC	QB
-15831	Nate Peterman	DEN	QB
-17005	Jalen Hurts	PHI	QB
-17843	Matt Corral		?
-17520	Ian Book	PHI	QB
-16421	Danny Etling	GB	QB
-19479	Drew Allar	PIT	QB
-18503	Tyson Bagent	CHI	QB
-16560	Daniel Jones	ATL	QB
-18221	Will Levis	NYJ	QB
-19164	KJ Jefferson		?
-18405	Dorian Thompson-Robinson	PHI	QB
-15825	Deshaun Watson	CLE	QB
-18588	Michael Pratt	TB	QB
-16985	Tua Tagovailoa	ATL	QB
-19161	Brady Cook	MIA	QB
-18483	Max Duggan	LAC	QB
-19486	Tommy Castellanos		?
-18518	Dion Golatt Jr.		?
-18228	Jake Haener	NYG	QB
-18585	Michael Penix Jr.	ATL	QB
-19482	Luke Altmyer	DET	QB
-16556	Kyle Allen	BUF	QB
-19159	Graham Mertz	HOU	QB
-19485	Cole Payton	PHI	QB
-16559	Drew Lock	SEA	QB
-17412	Davis Mills	HOU	QB
-17343	Tyler Huntley	BAL	QB
-13561	Blaine Gabbert		?
-11182	Philip Rivers	IND	QB
-17199	Jake Luton	LV	QB
-16175	Lamar Jackson	BAL	QB
-19158	Tyler Shough	NO	QB
-16526	Nick Mullens	SEA	QB
-13992	Russell Wilson	NYG	QB
-16174	Mason Rudolph	PIT	QB
-18397	Stetson Bennett	LAR	QB
-16847	Jake Browning	LAC	QB
-18595	Carter Bradley	JAX	QB
-19489	Kyron Drones	GB	QB
-17003	Jacob Eason	GB	QB
-19492	Grayson James		?
-16725	Jarrett Stidham	DEN	QB
-16587	Brett Rypien	LV	QB
-16180	Logan Woodside	ARI	QB
-15062	Sean Mannion	SEA	QB
-18186	Anthony Brown	BUF	QB
-13146	Brian Hoyer		?
-19475	Garrett Nussmeier	KC	QB
-19496	Blake Shapen		?
+18642	Jacob Cowing	SF	WR
 18535	Nathan Rourke		?
-15894	C.J. Beathard	DET	QB
-18592	Taulia Tagovailoa	ARI	QB
-18411	Sean Clifford	CIN	QB
-16525	Tim Boyle	TEN	QB
-19095	Jaxson Dart	NYG	QB
-19487	Miller Moss	CHI	QB
-16376	Mike White	CAR	QB
-19029	Tanner Mordecai	SF	QB
-17851	Bailey Zappe	NYJ	QB
-17056	P.J. Walker	SEA	QB
-15326	Trevor Siemian	ATL	QB
-16757	Easton Stick	TB	QB
-13731	Tyrod Taylor	GB	QB
-19481	Diego Pavia	BAL	QB
-17853	Skylar Thompson	BAL	QB
+16725	Jarrett Stidham	DEN	QB
 15058	Marcus Mariota	WAS	QB
-19478	Cade Klubnik	NYJ	QB
-17302	Chris Streveler	NYJ	QB
-17852	EJ Perry	JAX	QB
-19494	Walker Eget		?
-16505	Taylor Heinicke	LAC	QB
-12540	Joe Flacco	CIN	QB
-16119	Cooper Rush	PIT	QB
-15664	Brandon Allen	NE	QB
-16561	Will Grier	CAR	QB
+19847	Joe Fagnano	BAL	QB
+17356	Tanner Morgan	MIN	QB
+13146	Brian Hoyer		?
+16768	Gardner Minshew II	ARI	QB
+15894	C.J. Beathard	DET	QB
+7042	Tom Brady		?
+18405	Dorian Thompson-Robinson	PHI	QB
 17001	Jake Fromm		?
-19861	Austin Reed	BAL	QB
-17287	John Wolford	MIN	QB
-14383	Matt Barkley		?
-15057	Jameis Winston	NYG	QB
-16422	Alex McGough	GB	QB
-19100	Kurtis Rourke	SF	QB
-19495	Maverick McIvor		?
-19473	Ty Simpson	LAR	QB
-18226	Hendon Hooker	TEN	QB
-18140	Chris Oladokun	KC	QB
-14677	Jimmy Garoppolo		?
-16563	Kyler Murray	MIN	QB
+16587	Brett Rypien	LV	QB
+17005	Jalen Hurts	PHI	QB
+16526	Nick Mullens	SEA	QB
+19496	Blake Shapen		?
+19360	Cam Miller	GB	QB
+17343	Tyler Huntley	BAL	QB
+16175	Lamar Jackson	BAL	QB
+18221	Will Levis	NYJ	QB
+17350	Trey Lance	LAC	QB
+13731	Tyrod Taylor	GB	QB
+19160	Seth Henigan	IND	QB
+17853	Skylar Thompson	BAL	QB
 19493	Mark Gronowski	HOU	QB
-11494	Aaron Rodgers		?
-18424	Jaren Hall		?
-17848	Sam Howell	DAL	QB
-19157	Max Brosmer	MIN	QB
-18593	Sam Hartman	WAS	QB
-19101	Riley Leonard	IND	QB
+17843	Matt Corral		?
+17199	Jake Luton	LV	QB
+19159	Graham Mertz	HOU	QB
+19836	Jack Strand	ATL	QB
+19473	Ty Simpson	LAR	QB
+18503	Tyson Bagent	CHI	QB
+16174	Mason Rudolph	PIT	QB
+14202	Case Keenum	CHI	QB
+17705	Shane Buechele	IND	QB
+18228	Jake Haener	NYG	QB
+14678	A.J. McCarron		?
+18483	Max Duggan	LAC	QB
+16985	Tua Tagovailoa	ATL	QB
+17851	Bailey Zappe	NYJ	QB
+16560	Daniel Jones	ATL	QB
+19495	Maverick McIvor		?
+16559	Drew Lock	SEA	QB
+17056	P.J. Walker	SEA	QB
+16556	Kyle Allen	BUF	QB
+14677	Jimmy Garoppolo		?
+17302	Chris Streveler	NYJ	QB
+17003	Jacob Eason	GB	QB
+15057	Jameis Winston	NYG	QB
+19491	Behren Morton	NE	QB
+19164	KJ Jefferson		?
+18592	Taulia Tagovailoa	ARI	QB
+15326	Trevor Siemian	ATL	QB
+13992	Russell Wilson	NYG	QB
+19158	Tyler Shough	NO	QB
+11182	Philip Rivers	IND	QB
+19487	Miller Moss	CHI	QB
+16563	Kyler Murray	MIN	QB
+16788	Trace McSorley	WAS	QB
+19486	Tommy Castellanos		?
+17236	Ben DiNucci	DEN	QB
+19481	Diego Pavia	BAL	QB
+19489	Kyron Drones	GB	QB
+16505	Taylor Heinicke	LAC	QB
+15825	Deshaun Watson	CLE	QB
+19492	Grayson James		?
+16376	Mike White	CAR	QB
+18186	Anthony Brown	BUF	QB
+18518	Dion Golatt Jr.		?
+15670	Jeff Driskel	WAS	QB
+19094	Jalen Milroe	SEA	QB
+18411	Sean Clifford	CIN	QB
+19099	Dillon Gabriel	CLE	QB
+18594	Devin Leary	BAL	QB
+16902	David Blough	DET	QB
+18397	Stetson Bennett	LAR	QB
+15831	Nate Peterman	DEN	QB
+19100	Kurtis Rourke	SF	QB
+16421	Danny Etling	GB	QB
+18591	Joe Milton III	PHI	QB
+17352	Kyle Trask	DAL	QB
+19482	Luke Altmyer	DET	QB
+19479	Drew Allar	PIT	QB
+19478	Cade Klubnik	NYJ	QB
 17849	Desmond Ridder	GB	QB
-14952	Damien Williams	ARI	RB
-19399	Tre Stewart	ARI	RB
-18103	Trestan Ebner	CHI	RB
-18506	Hunter Luepke	DAL	RB
-19116	Devin Neal	WAS	RB
-18682	Dillon Johnson	CAR	RB
-18168	Bryant Koback	SEA	RB
-17668	Deon Jackson	DET	RB
-17567	Avery Williams	NYJ	RB
-18619	Jawhar Jordan	HOU	RB
-19447	Jacob Saylors	DET	RB
-17766	Spencer Brown	ATL	RB
-19073	Terrell Jennings	NE	RB
-19507	J'Mari Taylor	JAX	RB
-17568	Ben Mason	LAC	RB
-19504	Demond Claiborne	MIN	RB
-16042	Alex Armah	WAS	RB
-18157	Zander Horvath	MIA	RB
-17010	Ke'Shawn Vaughn		?
-16601	Trayveon Williams	DET	RB
+19484	Taylen Green	CLE	QB
+14673	Teddy Bridgewater	DET	QB
+19033	Adrian Martinez	SEA	QB
+19830	Brendan Sorsby		?
+15828	Mitchell Trubisky	TEN	QB
+15664	Brandon Allen	NE	QB
+19829	Haynes King	CAR	QB
+19861	Austin Reed	BAL	QB
+19483	Sawyer Robertson	LV	QB
+14383	Matt Barkley		?
+17357	Kellen Mond	NO	QB
+16422	Alex McGough	GB	QB
+17412	Davis Mills	HOU	QB
+17348	Justin Fields	KC	QB
+18590	Jordan Travis	NYJ	QB
+19052	Jason Bean	IND	QB
+12540	Joe Flacco	CIN	QB
+18289	Chase Garbers	LV	QB
+19101	Riley Leonard	IND	QB
+19095	Jaxson Dart	NYG	QB
+16119	Cooper Rush	PIT	QB
+18583	Drake Maye	NE	QB
+19475	Garrett Nussmeier	KC	QB
+18140	Chris Oladokun	KC	QB
+19025	Jack Plummer	CAR	QB
+19488	Jake Retzlaff	SEA	QB
+18588	Michael Pratt	TB	QB
+19485	Cole Payton	PHI	QB
+17852	EJ Perry	JAX	QB
+18226	Hendon Hooker	TEN	QB
+15893	Joshua Dobbs	DET	QB
+19494	Walker Eget		?
+16757	Easton Stick	TB	QB
+17349	Zach Wilson	NO	QB
+18585	Michael Penix Jr.	ATL	QB
+18595	Carter Bradley	JAX	QB
+15652	Nate Sudfeld		?
+19490	Athan Kaliakmanis	WAS	QB
+13561	Blaine Gabbert		?
+19161	Brady Cook	MIA	QB
+19029	Tanner Mordecai	SF	QB
+11494	Aaron Rodgers		?
+17520	Ian Book	PHI	QB
+19157	Max Brosmer	MIN	QB
+18424	Jaren Hall		?
+15062	Sean Mannion	SEA	QB
+17844	Kenny Pickett	CAR	QB
+16847	Jake Browning	LAC	QB
+18593	Sam Hartman	WAS	QB
+16525	Tim Boyle	TEN	QB
+17287	John Wolford	MIN	QB
+19162	Will Rogers		?
+17848	Sam Howell	DAL	QB
+16561	Will Grier	CAR	QB
+16180	Logan Woodside	ARI	QB
+19163	Donovan Smith		?
+17598	Sam Ehlinger	DEN	QB
 17183	Jason Huntley	IND	RB
-19528	Kentrel Bullock	CIN	RB
-18683	Isaac Guerendo	SF	RB
-18246	Tiyon Evans	CAR	RB
-16891	Patrick Laird	TB	RB
-17872	Pierre Strong Jr.	PIT	RB
-17622	Gerrid Doaks	HOU	RB
-17585	Chris Evans		?
-16853	Khari Blasingame	PHI	RB
-17324	Reggie Gilliam	NE	RB
-16871	D'Ernest Johnson	TEN	RB
-14175	Brandon Bolden	LV	RB
-19843	Jaden Nixon	GB	RB
-16199	John Kelly		?
-17871	Sincere McCormick	SF	RB
-16565	David Montgomery	HOU	RB
-19497	Jeremiyah Love	ARI	RB
-18891	Nathaniel Peat	DAL	RB
-19394	Lan Larison	NE	RB
-16988	Cam Akers		?
-16907	Andrew Beck	NYJ	RB
-18693	Michael Wiley	TB	RB
-19845	Gregory Desrosiers	LAC	RB
-19444	Brady Russell	SEA	RB
-19105	TreVeyon Henderson	NE	RB
-19522	Al-Jay Henderson	NYJ	RB
-17611	Jake Funk	JAX	RB
-16189	Nick Chubb	HOU	RB
-19111	Jarquez Hunter	NO	RB
-18604	Will Shipley	PHI	RB
-19041	Jacob Kibodi	CLE	RB
-18194	Raheem Blackshear	DET	RB
-15835	Dalvin Cook	DAL	RB
-16840	Devine Ozigbo	DET	RB
-19028	Jabari Small	DET	RB
-16197	Nyheim Hines	NO	RB
-16148	C.J. Ham	MIN	RB
-15444	Ezekiel Elliott		?
-17919	Dameon Pierce	CHI	RB
-17804	Tony Jones Jr.	ARI	RB
-18480	Lew Nichols III	PIT	RB
-18237	Roschon Johnson	CHI	RB
-16482	Mike Boone		?
-19514	Dean Connors	LAR	RB
-18613	Tahj Brooks	CIN	RB
-19211	Jaydon Blue	NO	RB
-15849	Marlon Mack		?
-19048	British Brooks	HOU	RB
-19529	Jaquez Moore		?
-19460	Amar Johnson	LAC	RB
-18606	Dylan Laube	LV	RB
-19524	Roydell Williams	DET	RB
-16186	Ronald Jones II		?
-16977	Trevor Etienne	CAR	RB
-18148	Brittain Brown	CHI	RB
-19434	Ulysses Bentley IV	CLE	RB
-15694	Dwayne Washington	DEN	RB
-17876	Travis Dye	NYJ	RB
-17878	Tyler Goodson	DAL	RB
-17359	Najee Harris	NYG	RB
-17275	JaMycal Hasty	NE	RB
-16437	Nick Bawden	HOU	RB
-18242	Kenny McIntosh		?
-19519	Mel Brown		?
-18297	Evan Hull	ARI	RB
-18062	Snoop Conner	DAL	RB
-19155	LeQuint Allen	JAX	RB
-16919	Austin Walter	LV	RB
-18597	Trey Benson	ARI	RB
-17011	Anthony McFarland Jr.		?
-15105	Ty Montgomery	NE	RB
-16937	Jakob Johnson	HOU	RB
-19114	Donovan Edwards	MIA	RB
-19167	Brashard Smith	KC	RB
-16374	Jordan Wilkins	CLE	RB
-16795	Travis Homer	PIT	RB
-17916	Zamir White	NO	RB
-19527	Davon Booth	IND	RB
-18236	Zach Evans		?
-17271	Jonathan Ward	BAL	RB
-17159	DeeJay Dallas	MIN	RB
-18075	Ty Chandler	NO	RB
-18884	Emani Bailey	CAR	RB
-16570	Miles Sanders		?
-19510	Terion Stewart	KC	RB
-15845	Jamaal Williams		?
-18288	Kendre Miller	DAL	RB
-15450	Jonathan Williams	WAS	RB
-19397	Deion Hankins	CHI	RB
-17014	Salvon Ahmed	CHI	RB
-15885	Corey Clement	ARI	RB
-19512	Rahsul Faison		?
-19061	Aaron Shampklin	MIA	RB
-18691	Jaden Shirden	CAR	RB
-17917	Kevin Harris	JAX	RB
-17365	Trey Sermon	ATL	RB
-19515	Jam Miller	ATL	RB
-18617	Carson Steele	PHI	RB
-18525	Jordan Mims	PHI	RB
-18612	Miyan Williams		?
-16589	Myles Gaskin		?
-17879	Tyler Badie	DEN	RB
-17316	Keith Smith	ATL	RB
-17877	Eric Gray	IND	RB
-15843	Kareem Hunt		?
-18299	Deneric Prince	NE	RB
-19508	Le'Veon Moss	MIA	RB
-19530	Cash Jones	ATL	RB
-17013	Eno Benjamin		?
-19115	Ja'Quinden Jackson	PHI	RB
-16169	Patrick Ricard	NYG	RB
-19587	Eli Heidenreich	PIT	RB
-19525	Anthony Hankerson	SEA	RB
-19418	Lawrance Toafili	NYJ	RB
-14314	Cordarrelle Patterson	PIT	RB
-17057	Antonio Gibson		?
-16343	Chase Edmonds	WAS	RB
-19026	Ian Wheeler	LAC	RB
-17017	La'Mical Perine	PIT	RB
 18607	Kimani Vidal	LAC	RB
-18614	Isaiah Davis	NYJ	RB
+18615	Rasheen Ali	BAL	RB
+18245	Mohamed Ibrahim	MIN	RB
+17404	Jermar Jefferson	ARI	RB
+19420	Zavier Scott	CHI	RB
+17878	Tyler Goodson	DAL	RB
+18292	Xazavian Valladay	MIN	RB
+17055	Joshua Kelley		?
+19510	Terion Stewart	KC	RB
+19524	Roydell Williams	DET	RB
+19633	Robert Henry Jr.	WAS	RB
+16853	Khari Blasingame	PHI	RB
+17567	Avery Williams	NYJ	RB
+17057	Antonio Gibson		?
+19170	Marcus Yarns	NO	RB
+17017	La'Mical Perine	PIT	RB
+19508	Le'Veon Moss	MIA	RB
+19512	Rahsul Faison		?
+17419	Elijah Mitchell	PHI	RB
+16199	John Kelly		?
+17917	Kevin Harris	JAX	RB
+16474	Jeff Wilson	MIA	RB
+18617	Carson Steele	PHI	RB
+17579	Gary Brightwell	CIN	RB
+15450	Jonathan Williams	WAS	RB
+17811	Nate McCrary	GB	RB
+17925	Julius Chestnut	TEN	RB
+16743	Qadree Ollison	PIT	RB
+18682	Dillon Johnson	CAR	RB
+19514	Dean Connors	LAR	RB
+18694	George Holani	SEA	RB
+18242	Kenny McIntosh		?
+18609	Cody Schrader	DEN	RB
+16699	Alexander Mattison	MIA	RB
+18606	Dylan Laube	LV	RB
+19115	Ja'Quinden Jackson	PHI	RB
+19519	Mel Brown		?
+19843	Jaden Nixon	GB	RB
+19518	Noah Whittington	HOU	RB
+19447	Jacob Saylors	DET	RB
+19061	Aaron Shampklin	MIA	RB
+16189	Nick Chubb	HOU	RB
+19525	Anthony Hankerson	SEA	RB
+13676	Taiwan Jones	NYG	RB
+14175	Brandon Bolden	LV	RB
+17804	Tony Jones Jr.	ARI	RB
+19073	Terrell Jennings	NE	RB
+17417	Larry Rountree III	HOU	RB
+18288	Kendre Miller	DAL	RB
+17013	Eno Benjamin		?
+19331	Robbie Ouzts	SEA	RB
+19394	Lan Larison	NE	RB
+16186	Ronald Jones II		?
+17766	Spencer Brown	ATL	RB
+18693	Michael Wiley	TB	RB
+17011	Anthony McFarland Jr.		?
+16927	Alec Ingold	LAC	RB
+17876	Travis Dye	NYJ	RB
+14952	Damien Williams	ARI	RB
+15845	Jamaal Williams		?
+17684	Adam Prentice	DEN	RB
+19166	Damien Martinez	GB	RB
+19397	Deion Hankins	CHI	RB
+17367	Demetric Felton		?
+17269	J.J. Taylor		?
+15840	D'Onta Foreman		?
+17871	Sincere McCormick	SF	RB
+18613	Tahj Brooks	CIN	RB
+15843	Kareem Hunt		?
+16937	Jakob Johnson	HOU	RB
+19105	TreVeyon Henderson	NE	RB
+18690	Keilan Robinson	NYJ	RB
+17810	Derrick Gore	WAS	RB
+16042	Alex Armah	WAS	RB
+19523	Devin Mockobee		?
+17585	Chris Evans		?
+18194	Raheem Blackshear	DET	RB
+19460	Amar Johnson	LAC	RB
+18157	Zander Horvath	MIA	RB
+16197	Nyheim Hines	NO	RB
+19504	Demond Claiborne	MIN	RB
+17825	Godwin Igwebuike	PIT	RB
+16989	Zack Moss		?
+19444	Brady Russell	SEA	RB
+16343	Chase Edmonds	WAS	RB
+16840	Devine Ozigbo	DET	RB
 17850	Isaiah Spiller	LV	RB
+16988	Cam Akers		?
+16481	Gus Edwards		?
+17879	Tyler Badie	DEN	RB
+19855	Anthony Tyus III	CAR	RB
+17866	Hassan Haskins	CLE	RB
+16565	David Montgomery	HOU	RB
+18611	Jase McClellan	TB	RB
+19375	Phil Mafah	NYG	RB
+19827	Roman Hemby	LV	RB
+14314	Cordarrelle Patterson	PIT	RB
+16482	Mike Boone		?
+16148	C.J. Ham	MIN	RB
+18604	Will Shipley	PHI	RB
+18884	Emani Bailey	CAR	RB
+18619	Jawhar Jordan	HOU	RB
+18612	Miyan Williams		?
+16907	Andrew Beck	NYJ	RB
+15839	Joe Mixon	SEA	RB
+18515	Khalan Laborn	SF	RB
+18451	Scott Matlock	LAC	RB
+15105	Ty Montgomery	NE	RB
+18618	Blake Watson	TEN	RB
+17275	JaMycal Hasty	NE	RB
+19459	Jacardia Wright	SEA	RB
+17611	Jake Funk	JAX	RB
+18103	Trestan Ebner	CHI	RB
+19167	Brashard Smith	KC	RB
+18597	Trey Benson	ARI	RB
+19497	Jeremiyah Love	ARI	RB
+17264	Patrick Taylor	SF	RB
+19528	Kentrel Bullock	CIN	RB
+17510	Kene Nwangwu	NYJ	RB
+18062	Snoop Conner	DAL	RB
+15986	Tarik Cohen	NYJ	RB
+18480	Lew Nichols III	PIT	RB
+18236	Zach Evans		?
+18891	Nathaniel Peat	DAL	RB
+18691	Jaden Shirden	CAR	RB
+15847	James Conner	ARI	RB
+19845	Gregory Desrosiers	LAC	RB
+17015	Darrynton Evans		?
+16871	D'Ernest Johnson	TEN	RB
+17872	Pierre Strong Jr.	PIT	RB
+15444	Ezekiel Elliott		?
+19026	Ian Wheeler	LAC	RB
+16169	Patrick Ricard	NYG	RB
+15252	Michael Burton	CLE	RB
+16570	Miles Sanders		?
+16374	Jordan Wilkins	CLE	RB
+17916	Zamir White	NO	RB
+17867	Jerome Ford	ARI	RB
+18893	Dante Miller		?
+19114	Donovan Edwards	MIA	RB
+17622	Gerrid Doaks	HOU	RB
+19042	Aidan Robbins	CLE	RB
+19823	Myles Montgomery	NE	RB
+17360	Kenneth Gainwell	TB	RB
+15391	Raheem Mostert	LV	RB
+19418	Lawrance Toafili	NYJ	RB
+15849	Marlon Mack		?
+18506	Hunter Luepke	DAL	RB
 19517	Jamal Haynes	CIN	RB
 19499	Jadarian Price	SEA	RB
-15391	Raheem Mostert	LV	RB
-15847	James Conner	ARI	RB
-19375	Phil Mafah	NYG	RB
-18451	Scott Matlock	LAC	RB
-19516	Chip Trayanum	NYJ	RB
-18555	Jason Cabinda	DET	RB
-16927	Alec Ingold	LAC	RB
-18026	Tyrion Davis-Price	GB	RB
-16481	Gus Edwards		?
-18611	Jase McClellan	TB	RB
-19824	E.J. Smith	KC	RB
-18239	DeWayne McBride	MIN	RB
-17055	Joshua Kelley		?
-19166	Damien Martinez	GB	RB
-16699	Alexander Mattison	MIA	RB
-18609	Cody Schrader	DEN	RB
-18207	Ronnie Rivers	LAR	RB
-18233	Devon Achane	MIA	RB
-17367	Demetric Felton		?
-18885	Kendall Milton	CIN	RB
-18886	Daijun Edwards	PIT	RB
-18190	Malik Davis	DAL	RB
-19523	Devin Mockobee		?
-15839	Joe Mixon	SEA	RB
-19526	Angel Johnson		?
+19522	Al-Jay Henderson	NYJ	RB
+17324	Reggie Gilliam	NE	RB
+17877	Eric Gray	IND	RB
 18290	Israel Abanikanda	DAL	RB
-17296	Ty'Son Williams	ARI	RB
-19509	Desmond Reid	BUF	RB
-18524	Hassan Hall	ARI	RB
-19521	Logan Diggs		?
-18510	Jaleel McLaughlin	LAC	RB
-17404	Jermar Jefferson	ARI	RB
-19823	Myles Montgomery	NE	RB
-19855	Anthony Tyus III	CAR	RB
-15840	D'Onta Foreman		?
-17684	Adam Prentice	DEN	RB
-15886	Jeremy McNichols	WAS	RB
-19511	Jaydn Ott	KC	RB
-17417	Larry Rountree III	HOU	RB
-19042	Aidan Robbins	CLE	RB
-13676	Taiwan Jones	NYG	RB
-18515	Khalan Laborn	SF	RB
-18243	Deuce Vaughn	HOU	RB
+18168	Bryant Koback	SEA	RB
+18525	Jordan Mims	PHI	RB
+18555	Jason Cabinda	DET	RB
+18886	Daijun Edwards	PIT	RB
+18233	Devon Achane	MIA	RB
+17359	Najee Harris	NYG	RB
+18297	Evan Hull	ARI	RB
+19048	British Brooks	HOU	RB
 18244	Camerun Peoples	CAR	RB
-17825	Godwin Igwebuike	PIT	RB
-19172	Montrell Johnson Jr.	CAR	RB
-15252	Michael Burton	CLE	RB
-18893	Dante Miller		?
-19633	Robert Henry Jr.	WAS	RB
-18245	Mohamed Ibrahim	MIN	RB
-19113	Kalel Mullings	TEN	RB
-17810	Derrick Gore	WAS	RB
-18292	Xazavian Valladay	MIN	RB
-17012	Clyde Edwards-Helaire		?
-19827	Roman Hemby	LV	RB
-16989	Zack Moss		?
-17360	Kenneth Gainwell	TB	RB
-17269	J.J. Taylor		?
-16404	Boston Scott	PIT	RB
-17419	Elijah Mitchell	PHI	RB
-17866	Hassan Haskins	CLE	RB
-18690	Keilan Robinson	NYJ	RB
-18610	Frank Gore Jr.	BUF	RB
-18618	Blake Watson	TEN	RB
-16743	Qadree Ollison	PIT	RB
-19518	Noah Whittington	HOU	RB
-17264	Patrick Taylor	SF	RB
-17510	Kene Nwangwu	NYJ	RB
-19459	Jacardia Wright	SEA	RB
-19420	Zavier Scott	CHI	RB
-17925	Julius Chestnut	TEN	RB
-18615	Rasheen Ali	BAL	RB
+15835	Dalvin Cook	DAL	RB
+19527	Davon Booth	IND	RB
+16977	Trevor Etienne	CAR	RB
+19824	E.J. Smith	KC	RB
 17918	Keaontay Ingram		?
+19172	Montrell Johnson Jr.	CAR	RB
+19511	Jaydn Ott	KC	RB
+17668	Deon Jackson	DET	RB
+19155	LeQuint Allen	JAX	RB
+19530	Cash Jones	ATL	RB
+19509	Desmond Reid	BUF	RB
+19028	Jabari Small	DET	RB
+18075	Ty Chandler	NO	RB
+17012	Clyde Edwards-Helaire		?
+18148	Brittain Brown	CHI	RB
+16891	Patrick Laird	TB	RB
 17727	Jaret Patterson	DEN	RB
-17579	Gary Brightwell	CIN	RB
-17867	Jerome Ford	ARI	RB
-19513	Adam Randall	BAL	RB
-18523	Elijah Dotson	ATL	RB
-18241	Tyjae Spears	TEN	RB
-19331	Robbie Ouzts	SEA	RB
-17015	Darrynton Evans		?
-16474	Jeff Wilson	MIA	RB
-19170	Marcus Yarns	NO	RB
-15986	Tarik Cohen	NYJ	RB
-18695	Louis Rees-Zammit	JAX	RB
-19520	CJ Donaldson	NO	RB
-18517	Tyler Hoosman	LAC	RB
-18694	George Holani	SEA	RB
+19399	Tre Stewart	ARI	RB
+17919	Dameon Pierce	CHI	RB
+17296	Ty'Son Williams	ARI	RB
 19171	Jordan James	SF	RB
-17811	Nate McCrary	GB	RB
+18683	Isaac Guerendo	SF	RB
+19520	CJ Donaldson	NO	RB
+18246	Tiyon Evans	CAR	RB
+17014	Salvon Ahmed	CHI	RB
+16404	Boston Scott	PIT	RB
+18885	Kendall Milton	CIN	RB
+17010	Ke'Shawn Vaughn		?
+16919	Austin Walter	LV	RB
+19587	Eli Heidenreich	PIT	RB
+18510	Jaleel McLaughlin	LAC	RB
+17271	Jonathan Ward	BAL	RB
+17568	Ben Mason	LAC	RB
+18243	Deuce Vaughn	HOU	RB
+19116	Devin Neal	WAS	RB
+16589	Myles Gaskin		?
 16122	Dare Ogunbowale	HOU	RB
-15852	John Ross	PHI	WR
-18649	Bru McCoy		?
-16574	N'Keal Harry	SEA	WR
-17401	D'Wayne Eskridge	MIN	WR
-18175	Jalen Virgil	BUF	WR
-16118	Keelan Cole	LV	WR
-18435	Puka Nacua	LAR	WR
-17384	Seth Williams	LV	WR
-18883	Terique Owens	SF	WR
-19358	Tommy Mellott	NO	WR
-17311	Malik Taylor	DET	WR
-19081	Jermaine Jackson	NO	WR
-19575	Devonte Ross	LAC	WR
-18549	Josh Ali		?
-16996	Tyler Johnson	NYJ	WR
-15856	Isaiah Ford	CHI	WR
-19136	Jimmy Horn Jr.	CLE	WR
-14312	DeAndre Hopkins	BAL	WR
-18271	Charlie Jones	NYG	WR
-16668	Mecole Hardman	IND	WR
-16575	Marquise Brown		?
-19419	Gage Larvadain	BAL	WR
-17620	Tre Nixon	NE	WR
-19841	Wesley Grimes	SF	WR
-16843	Jalen Guyton	LV	WR
-15103	Jamison Crowder		?
-19193	Beaux Collins	ATL	WR
-18654	Jordan Whittington	LAR	WR
-19187	Roc Taylor	CAR	WR
-19395	Kelly Akharaiyi	ARI	WR
-18827	Tejhaun Palmer	LAC	WR
-18258	Tyler Scott	LAR	WR
-16213	Deon Cain	BUF	WR
-16964	Greg Ward		?
-16493	Cam Sims	CAR	WR
-16577	Hakeem Butler	DEN	WR
-19137	Kobe Hudson	CAR	WR
-17025	Denzel Mims	DAL	WR
-19173	Jaylin Noel	HOU	WR
-19842	E.J. Williams Jr.	CAR	WR
-18630	Xavier Legette	CAR	WR
-16598	Parris Campbell	DAL	WR
-15473	Sterling Shepard	NYJ	WR
-18823	Casey Washington	CAR	WR
-16613	Terry McLaurin	WAS	WR
-16410	Equanimeous St. Brown		?
-15634	Tyreek Hill		?
-19560	Noah Thomas	CIN	WR
-17901	Joseph Ngata	PHI	WR
-15858	Josh Reynolds	NYJ	WR
-16740	Hunter Renfrow	CAR	WR
-19398	Tru Edwards	LAR	WR
-16397	Russell Gage	SF	WR
-17794	Austin Watkins	PHI	WR
-18069	Montrell Washington	HOU	WR
-17591	Jalen Camp	CLE	WR
-17633	Kawaan Baker	GB	WR
-16390	Ray-Ray McCloud	CHI	WR
-17301	Austin Mack	ATL	WR
-19138	Nick Nash	WAS	WR
-17182	Isaiah Coulter	BUF	WR
-19400	Jamaal Pritchett	NYJ	WR
-17587	Racey McMath	DAL	WR
-18267	Rakim Jarrett	PIT	WR
-19183	LaJohntay Wester	NYG	WR
-18528	Brandon Johnson	PIT	WR
-19038	Kazmeir Allen	WAS	WR
-17385	Amari Rodgers	IND	WR
-17421	Jaelon Darden	SEA	WR
-17807	Kristian Wilkerson	ATL	WR
-18627	Devontez Walker	BAL	WR
-18511	Jacob Copeland	PIT	WR
-17022	Donovan Peoples-Jones		?
-18504	Matt Landers	TEN	WR
-19139	Ricky White III	SEA	WR
-18473	Colton Dowell	PIT	WR
-19390	Isaiah Neyor	GB	WR
-16018	Jamal Agnew	WAS	WR
-19416	Shedrick Jackson	ARI	WR
-18270	Jalen Wayne	GB	WR
-15651	Jakeem Grant	ATL	WR
-19543	Chris Brazzell II	CAR	WR
-18070	Kyle Philips	LV	WR
-19189	Elijhah Badger	KC	WR
-19020	Ramel Keyton	TEN	WR
-16616	David Sills	TB	WR
-19192	Julian Fleming	GB	WR
-18577	D.J. Montgomery	IND	WR
-17928	Calvin Austin III	NYG	WR
-17314	Jeff Smith	ARI	WR
-19083	Bryce Oliver	HOU	WR
-19571	Lewis Bond	HOU	WR
-17338	Kendall Hinton	DEN	WR
-19470	Dylan Drummond	ATL	WR
-17033	Quintez Cephus	HOU	WR
-18176	Alex Bachman	LAR	WR
-16073	David Moore	CAR	WR
-18646	Luke McCaffrey	WAS	WR
-16997	KJ Hamler		?
-19578	Malik Rutherford	ATL	WR
-19583	Max Tomczak	BUF	WR
-18255	Trey Palmer	NO	WR
-18551	Elijah Cooks	CAR	WR
-17276	Kirk Merritt	NO	WR
-17030	Collin Johnson	LV	WR
-14710	Martavis Bryant		?
-19552	Aaron Anderson	CLE	WR
-18179	Deven Thompkins	LV	WR
-17893	Wan'Dale Robinson	TEN	WR
-17927	Erik Ezukanma	PHI	WR
-17627	Ben Skowronek	PIT	WR
-19850	Montorie Foster Jr.	SEA	WR
-17382	Ihmir Smith-Marsette	BAL	WR
-17112	Lynn Bowden Jr.		?
-16674	Diontae Johnson	CLE	WR
-19563	De'Zhaun Stribling	SF	WR
-19556	Brenen Thompson	LAC	WR
-19150	Travis Hunter	JAX	WR
-17312	Isaiah Zuber	LV	WR
-18640	Jamari Thrash	TEN	WR
-17280	Marquez Callaway	LV	WR
-18545	Kearis Jackson	HOU	WR
-18209	DJ Turner	HOU	WR
-18637	Johnny Wilson	PHI	WR
-16618	Stanley Morgan	TEN	WR
-15108	Chris Conley		?
-19191	Joey Hobert		?
-18635	Ricky Pearsall	SF	WR
-18685	Jha'Quan Jackson	TB	WR
-17257	Tyrie Cleveland	IND	WR
-18652	Zakhari Franklin	LV	WR
-19558	Dane Key	DEN	WR
-14363	Marquise Goodwin		?
-15094	Nelson Agholor		?
-17374	Rashod Bateman	BAL	WR
-14708	Davante Adams	LAR	WR
-16995	Brandon Aiyuk	WAS	WR
-19860	Coleman Owen	GB	WR
-16551	Trent Sherfield	BUF	WR
-16124	Kendrick Bourne	ARI	WR
-17949	Danny Gray		?
-18514	Jake Bobo	SEA	WR
-17607	Mike Strachan	WAS	WR
-19554	Chase Roberts	LV	WR
-17331	River Cracraft	WAS	WR
-17378	Terrace Marshall Jr.	MIA	WR
-16876	Trinity Benson	CLE	WR
-16848	Cody Thompson	TB	WR
-16217	Dante Pettis	SF	WR
-19828	Jordan Hudson	DAL	WR
-17028	Chase Claypool		?
-15738	Robbie Chosen	WAS	WR
-19856	KeShawn Williams	ARI	WR
-19406	Joshua Cephus	JAX	WR
-17501	Dez Fitzpatrick	LAC	WR
-16024	Isaiah McKenzie	MIA	WR
-19865	Max Hurleman	PIT	WR
-18102	Michael Woods II	DEN	WR
-19584	Romello Brinson	DAL	WR
-19176	Kaden Prather	GB	WR
-19577	Jahmal Edrine		?
-17263	Easop Winston Jr.	NYJ	WR
-15595	Chris Moore	BAL	WR
-19581	Jordan Mosley		?
-18261	Bryce Ford-Wheaton	NYG	WR
-19572	Donavon Greene		?
-18539	Malik Heath	WAS	WR
-17315	Tyron Johnson	DAL	WR
-19585	Ja'Mori Maclin	BUF	WR
-12675	Matt Slater	NE	WR
-18507	Justin Marshall	SEA	WR
-18298	Jayden Reed	GB	WR
-16029	Trent Taylor	SF	WR
-15086	Amari Cooper		?
-16572	A.J. Brown	NE	WR
-15853	JuJu Smith-Schuster		?
-15759	Alex Erickson	HOU	WR
-17586	Shi Smith	KC	WR
-17669	Tarik Black	DET	WR
-18499	Grant DuBose	BUF	WR
-16514	Zach Pascal		?
-18647	De'Corian Clark		?
-17375	Justyn Ross	KC	WR
-19573	Chris Hilton Jr.	GB	WR
-18527	Aron Cruickshank	PIT	WR
-19835	Cameron Dorner	TEN	WR
-19024	Ty James	MIN	WR
-17756	Austin Trammell	JAX	WR
-17389	Kadarius Toney		?
-19570	Caullin Lacy	NYJ	WR
-16204	Marcell Ateman	BUF	WR
-19793	Anthony Smith	DAL	WR
-16954	Diontae Spencer	NYJ	WR
-14980	Adam Thielen	PIT	WR
-19383	Junior Bergen	NYJ	WR
-16778	Juwann Winfree	HOU	WR
-16279	D.J. Chark		?
-17392	Anthony Schwartz	MIA	WR
-15857	Zay Jones	ARI	WR
-19417	Lucky Jackson	DET	WR
-16203	James Washington	ATL	WR
-18634	Brenden Rice		?
-15669	Mike Thomas	BAL	WR
-18180	Michael Bandy	DEN	WR
-16765	KeeSean Johnson	BUF	WR
-18173	Tom Kennedy	DET	WR
-17712	Brandon Smith	PIT	WR
-19068	Ryan Miller	NE	WR
-15850	Corey Davis		?
-18178	Devon Allen	PHI	WR
-19180	Samuel Brown		?
-18657	Hayden Hatten	SEA	WR
-16379	Marquez Valdes-Scantling	DAL	WR
-16923	Deonte Harty		?
-19413	Darius Cooper	PHI	WR
-18651	Malik Washington	MIA	WR
-17216	Isaiah Hodgins	PIT	WR
-19412	Luke Floriea	CLE	WR
-18421	Dontayvion Wicks	PHI	WR
-18521	Jason Brownlee	LV	WR
-18520	Pokey Wilson	NYJ	WR
-18650	Dominic Lovett	DET	WR
-16455	Allen Lazard	NYJ	WR
-18366	Michael Wilson	ARI	WR
-16509	Brandon Powell		?
-18171	Lance McCutcheon	TEN	WR
-17026	James Proche	TEN	WR
-19582	Vinny Anthony II	ATL	WR
-16535	KhaDarel Hodge	SF	WR
-18868	Tahj Washington	PHI	WR
-16990	Laviska Shenault Jr.	BUF	WR
-16366	Daurice Fountain	DET	WR
-19124	Jalen Royals	KC	WR
-18687	Lideatrick Griffin	GB	WR
-19542	Nic Anderson		?
-18212	Trenton Irwin	SF	WR
-19410	Traeshon Holden	DAL	WR
-16622	Miles Boykin	CHI	WR
-18655	Robert Lewis	MIN	WR
-16842	Steven Sims	ARI	WR
-17402	Josh Palmer	BUF	WR
-19549	Eric McAlister		?
-16886	Antoine Wesley	LV	WR
-18688	Cornelius Johnson	BAL	WR
-19186	Kyren Lacy		?
-16216	Trey Quinn	DET	WR
-18505	Malik Cunningham	DET	WR
-19182	Will Sheppard	MIA	WR
-16353	Justin Watson	KC	WR
-19576	Barion Brown	NO	WR
-16205	Anthony Miller	BAL	WR
-19586	DT Sheffield	NYJ	WR
-16215	Christian Kirk	SF	WR
-17399	Marquez Stevenson	CAR	WR
-16541	Keith Kirkwood	BAL	WR
-18534	Chase Cota	CLE	WR
-16994	Gabriel Davis	BUF	WR
-18466	Antoine Green	DET	WR
-19857	Kolbe Katsis	DEN	WR
-19568	Hank Beatty	TEN	WR
-14326	Robert Woods	PIT	WR
-18644	Javon Baker	SF	WR
-18686	Bub Means	ARI	WR
-18568	Trishton Jackson	ARI	WR
-15097	Tyler Lockett	LV	WR
-18496	Ronnie Bell	ARI	WR
-16412	Braxton Berrios	NYG	WR
-19838	Dalen Cambre	NYG	WR
-19194	Ja'Corey Brooks	WAS	WR
-19022	Mason Tipton	NO	WR
-15363	Willie Snead		?
-14703	Odell Beckham Jr.	MIN	WR
-19631	Jeff Caldwell	KC	WR
-17903	Kevin Austin Jr.	NO	WR
-17674	Tim Jones	JAX	WR
-19175	Antwane Wells Jr.	ATL	WR
-17379	Dazz Newsome	SF	WR
-16524	Byron Pringle	WAS	WR
-18645	Marcus Rosemy-Jacksaint	PHI	WR
-19757	Kendrick Law	DET	WR
-19403	Joaquin Davis	PIT	WR
-17571	Frank Darby	SF	WR
-19825	Tyren Montgomery	TEN	WR
-18488	Jalen Brooks	ARI	WR
-17817	Nick Westbrook-Ikhine	IND	WR
-19550	Eric Rivers	TB	WR
-18631	Jermaine Burton		?
-15851	Mike Williams		?
-19040	Xavier Weaver	ARI	WR
-18643	Ainias Smith		?
-19091	Jared Wayne	MIA	WR
-19579	Kobe Prentice	NYG	WR
-16211	Tre'Quan Smith	DET	WR
-15098	Phillip Dorsett	ARI	WR
-18301	Jonathan Mingo	DAL	WR
-19580	Jalen Walthall	NYJ	WR
-16798	Scott Miller	CHI	WR
-19190	Da'Quan Felton	NYJ	WR
-18892	John Jiles	NE	WR
-17221	Dezmon Patmon	CAR	WR
-19844	Brennan Presley	LAR	WR
-19074	Tyreik McAllister	LV	WR
-14704	Allen Robinson		?
-16762	Darius Slayton	MIN	WR
-18648	Moose Muhammad III	CAR	WR
-15855	Curtis Samuel	BUF	WR
-16870	Lil'Jordan Humphrey	DEN	WR
-19177	Chimere Dike	TEN	WR
+19041	Jacob Kibodi	CLE	RB
+18026	Tyrion Davis-Price	GB	RB
+18190	Malik Davis	DAL	RB
+16437	Nick Bawden	HOU	RB
+19507	J'Mari Taylor	JAX	RB
+17316	Keith Smith	ATL	RB
+18523	Elijah Dotson	ATL	RB
+17365	Trey Sermon	ATL	RB
+16601	Trayveon Williams	DET	RB
+18614	Isaiah Davis	NYJ	RB
+18517	Tyler Hoosman	LAC	RB
+18299	Deneric Prince	NE	RB
+18239	DeWayne McBride	MIN	RB
+18241	Tyjae Spears	TEN	RB
+19211	Jaydon Blue	NO	RB
+19515	Jam Miller	ATL	RB
+18610	Frank Gore Jr.	BUF	RB
+16795	Travis Homer	PIT	RB
+18524	Hassan Hall	ARI	RB
+15886	Jeremy McNichols	WAS	RB
+19516	Chip Trayanum	NYJ	RB
+19529	Jaquez Moore		?
+18207	Ronnie Rivers	LAR	RB
+15694	Dwayne Washington	DEN	RB
+19521	Logan Diggs		?
+19526	Angel Johnson		?
+19434	Ulysses Bentley IV	CLE	RB
+19111	Jarquez Hunter	NO	RB
+18237	Roschon Johnson	CHI	RB
+15885	Corey Clement	ARI	RB
+19113	Kalel Mullings	TEN	RB
+17159	DeeJay Dallas	MIN	RB
+18695	Louis Rees-Zammit	JAX	RB
+19513	Adam Randall	BAL	RB
 19195	Jaylin Lane	WAS	WR
-19564	Trebor Pena	JAX	WR
-18633	Ja'Lynn Polk	NO	WR
-15470	Tyler Boyd		?
-16917	Gunner Olszewski	NYG	WR
-19567	Squirrel White	CHI	WR
-18170	Dennis Houston	TB	WR
-15356	Damiere Byrd		?
-16854	Keelan Doss		?
-19047	Kameron Johnson	TB	WR
-16602	Andy Isabella	SF	WR
-19197	Arian Smith	NYJ	WR
-18300	A.T. Perry	PIT	WR
-18262	Jalen Moreno-Cropper	NO	WR
-16557	Marcus Kemp	WAS	WR
-17223	Freddie Swain	CHI	WR
-17634	Dax Milne		?
-19132	Jayden Higgins	HOU	WR
-17565	Cornell Powell	PIT	WR
-17032	Jauan Jennings		?
-15343	DeAndre Carter	DET	WR
-19775	Emmanuel Henderson Jr.	SEA	WR
-16440	Richie James		?
-17387	Dyami Brown	WAS	WR
-18412	Justin Shorter	PHI	WR
-17797	Cade Johnson	SEA	WR
-14212	Cole Beasley	NYG	WR
-16918	Malik Turner	SF	WR
-15882	Noah Brown	LV	WR
-16858	Penny Hart	ATL	WR
-15466	Michael Thomas		?
+15850	Corey Davis		?
 17950	Tyquan Thornton	KC	WR
-17891	Alec Pierce	IND	WR
-17330	Nsimba Webster		?
+19825	Tyren Montgomery	TEN	WR
+18496	Ronnie Bell	ARI	WR
+18070	Kyle Philips	LV	WR
 16212	Cedrick Wilson	DET	WR
+17030	Collin Johnson	LV	WR
+18527	Aron Cruickshank	PIT	WR
+19575	Devonte Ross	LAC	WR
+15651	Jakeem Grant	ATL	WR
+19563	De'Zhaun Stribling	SF	WR
+16217	Dante Pettis	SF	WR
+16440	Richie James		?
+15857	Zay Jones	ARI	WR
+16990	Laviska Shenault Jr.	BUF	WR
+19137	Kobe Hudson	CAR	WR
+16843	Jalen Guyton	LV	WR
+17903	Kevin Austin Jr.	NO	WR
+19091	Jared Wayne	MIA	WR
+15086	Amari Cooper		?
+19583	Max Tomczak	BUF	WR
+19793	Anthony Smith	DAL	WR
+18654	Jordan Whittington	LAR	WR
+19841	Wesley Grimes	SF	WR
+19177	Chimere Dike	TEN	WR
+17402	Josh Palmer	BUF	WR
+17216	Isaiah Hodgins	PIT	WR
+16995	Brandon Aiyuk	WAS	WR
+17311	Malik Taylor	DET	WR
+17591	Jalen Camp	CLE	WR
+18520	Pokey Wilson	NYJ	WR
+16353	Justin Watson	KC	WR
+18649	Bru McCoy		?
+17399	Marquez Stevenson	CAR	WR
+17331	River Cracraft	WAS	WR
+16412	Braxton Berrios	NYG	WR
+19398	Tru Edwards	LAR	WR
+15738	Robbie Chosen	WAS	WR
+19580	Jalen Walthall	NYJ	WR
+16668	Mecole Hardman	IND	WR
+17385	Amari Rodgers	IND	WR
+18645	Marcus Rosemy-Jacksaint	PHI	WR
+16514	Zach Pascal		?
+18212	Trenton Irwin	SF	WR
+19068	Ryan Miller	NE	WR
+17032	Jauan Jennings		?
+18170	Dennis Houston	TB	WR
+17817	Nick Westbrook-Ikhine	IND	WR
 18512	Dontay Demus Jr.	BAL	WR
-18668	Jared Wiley	KC	TE
-18671	Erick All	CIN	TE
-19619	Matt Lauter	NO	TE
-18665	Jaheim Bell	PIT	TE
-16103	Taysom Hill	NO	TE
-16713	Trevon Wesco	LV	TE
-16413	Jordan Thomas	ATL	TE
-19148	Moliki Matavao	NO	TE
-19620	Luke Hasz		?
-19616	Amari Niblack		?
-18542	Julian Hill	NE	TE
-15126	Blake Bell		?
-19595	Marlin Klein	HOU	TE
-15889	Gerald Everett		?
-16332	Will Dissly	LAC	TE
-18556	David Wells	TB	TE
+18507	Justin Marshall	SEA	WR
+19406	Joshua Cephus	JAX	WR
+19150	Travis Hunter	JAX	WR
+16616	David Sills	TB	WR
+15856	Isaiah Ford	CHI	WR
+19552	Aaron Anderson	CLE	WR
+16455	Allen Lazard	NYJ	WR
+16541	Keith Kirkwood	BAL	WR
+15882	Noah Brown	LV	WR
+19838	Dalen Cambre	NYG	WR
+18688	Cornelius Johnson	BAL	WR
+19584	Romello Brinson	DAL	WR
+16018	Jamal Agnew	WAS	WR
+19124	Jalen Royals	KC	WR
+19189	Elijhah Badger	KC	WR
+18883	Terique Owens	SF	WR
+17607	Mike Strachan	WAS	WR
+19194	Ja'Corey Brooks	WAS	WR
+18171	Lance McCutcheon	TEN	WR
+18647	De'Corian Clark		?
+19083	Bryce Oliver	HOU	WR
+17301	Austin Mack	ATL	WR
+17330	Nsimba Webster		?
+18271	Charlie Jones	NYG	WR
+14708	Davante Adams	LAR	WR
+18539	Malik Heath	WAS	WR
+17620	Tre Nixon	NE	WR
+16798	Scott Miller	CHI	WR
+16622	Miles Boykin	CHI	WR
+16613	Terry McLaurin	WAS	WR
+19183	LaJohntay Wester	NYG	WR
+19197	Arian Smith	NYJ	WR
+19567	Squirrel White	CHI	WR
+17901	Joseph Ngata	PHI	WR
+19182	Will Sheppard	MIA	WR
+18892	John Jiles	NE	WR
+17276	Kirk Merritt	NO	WR
+17421	Jaelon Darden	SEA	WR
+18687	Lideatrick Griffin	GB	WR
+17794	Austin Watkins	PHI	WR
+16917	Gunner Olszewski	NYG	WR
+17026	James Proche	TEN	WR
+17022	Donovan Peoples-Jones		?
+17565	Cornell Powell	PIT	WR
+19560	Noah Thomas	CIN	WR
+16211	Tre'Quan Smith	DET	WR
+19400	Jamaal Pritchett	NYJ	WR
+18514	Jake Bobo	SEA	WR
+19358	Tommy Mellott	NO	WR
+18827	Tejhaun Palmer	LAC	WR
+18551	Elijah Cooks	CAR	WR
+19860	Coleman Owen	GB	WR
+15858	Josh Reynolds	NYJ	WR
+16397	Russell Gage	SF	WR
+18627	Devontez Walker	BAL	WR
+16923	Deonte Harty		?
+18505	Malik Cunningham	DET	WR
+18504	Matt Landers	TEN	WR
+18300	A.T. Perry	PIT	WR
+18255	Trey Palmer	NO	WR
+14980	Adam Thielen	PIT	WR
+17375	Justyn Ross	KC	WR
+18657	Hayden Hatten	SEA	WR
+18651	Malik Washington	MIA	WR
+19857	Kolbe Katsis	DEN	WR
+19419	Gage Larvadain	BAL	WR
+18640	Jamari Thrash	TEN	WR
+17379	Dazz Newsome	SF	WR
+17315	Tyron Johnson	DAL	WR
+18412	Justin Shorter	PHI	WR
+17389	Kadarius Toney		?
+18634	Brenden Rice		?
+15363	Willie Snead		?
+19040	Xavier Weaver	ARI	WR
+18301	Jonathan Mingo	DAL	WR
+17280	Marquez Callaway	LV	WR
+16204	Marcell Ateman	BUF	WR
+14326	Robert Woods	PIT	WR
+19047	Kameron Johnson	TB	WR
+18421	Dontayvion Wicks	PHI	WR
+17928	Calvin Austin III	NYG	WR
+19856	KeShawn Williams	ARI	WR
+14703	Odell Beckham Jr.	MIN	WR
+16279	D.J. Chark		?
+17223	Freddie Swain	CHI	WR
+16215	Christian Kirk	SF	WR
+19571	Lewis Bond	HOU	WR
+17949	Danny Gray		?
+15098	Phillip Dorsett	ARI	WR
+19470	Dylan Drummond	ATL	WR
+19572	Donavon Greene		?
+15473	Sterling Shepard	NYJ	WR
+16577	Hakeem Butler	DEN	WR
+19038	Kazmeir Allen	WAS	WR
+15855	Curtis Samuel	BUF	WR
+19190	Da'Quan Felton	NYJ	WR
+16557	Marcus Kemp	WAS	WR
+18261	Bryce Ford-Wheaton	NYG	WR
+19176	Kaden Prather	GB	WR
+16379	Marquez Valdes-Scantling	DAL	WR
+18176	Alex Bachman	LAR	WR
+19139	Ricky White III	SEA	WR
+19417	Lucky Jackson	DET	WR
+16954	Diontae Spencer	NYJ	WR
+19844	Brennan Presley	LAR	WR
+18648	Moose Muhammad III	CAR	WR
+16073	David Moore	CAR	WR
+16029	Trent Taylor	SF	WR
+18534	Chase Cota	CLE	WR
+16551	Trent Sherfield	BUF	WR
+18644	Javon Baker	SF	WR
+16575	Marquise Brown		?
+19842	E.J. Williams Jr.	CAR	WR
+19564	Trebor Pena	JAX	WR
+15470	Tyler Boyd		?
+12675	Matt Slater	NE	WR
+17025	Denzel Mims	DAL	WR
+19576	Barion Brown	NO	WR
+19193	Beaux Collins	ATL	WR
+17893	Wan'Dale Robinson	TEN	WR
+15343	DeAndre Carter	DET	WR
+16997	KJ Hamler		?
+19631	Jeff Caldwell	KC	WR
+18630	Xavier Legette	CAR	WR
+19568	Hank Beatty	TEN	WR
+19410	Traeshon Holden	DAL	WR
+18488	Jalen Brooks	ARI	WR
+19828	Jordan Hudson	DAL	WR
+19581	Jordan Mosley		?
+19395	Kelly Akharaiyi	ARI	WR
+17633	Kawaan Baker	GB	WR
+19570	Caullin Lacy	NYJ	WR
+19081	Jermaine Jackson	NO	WR
+16574	N'Keal Harry	SEA	WR
+17182	Isaiah Coulter	BUF	WR
+18521	Jason Brownlee	LV	WR
+17112	Lynn Bowden Jr.		?
+19132	Jayden Higgins	HOU	WR
+18868	Tahj Washington	PHI	WR
+15094	Nelson Agholor		?
+18643	Ainias Smith		?
+19136	Jimmy Horn Jr.	CLE	WR
+19586	DT Sheffield	NYJ	WR
+19577	Jahmal Edrine		?
+18646	Luke McCaffrey	WAS	WR
+19550	Eric Rivers	TB	WR
+17401	D'Wayne Eskridge	MIN	WR
+19403	Joaquin Davis	PIT	WR
+16996	Tyler Johnson	NYJ	WR
+19413	Darius Cooper	PHI	WR
+17587	Racey McMath	DAL	WR
+17028	Chase Claypool		?
+18298	Jayden Reed	GB	WR
+16964	Greg Ward		?
+17927	Erik Ezukanma	PHI	WR
+18499	Grant DuBose	BUF	WR
+15356	Damiere Byrd		?
+16602	Andy Isabella	SF	WR
+19383	Junior Bergen	NYJ	WR
+15595	Chris Moore	BAL	WR
+18366	Michael Wilson	ARI	WR
+18545	Kearis Jackson	HOU	WR
+18267	Rakim Jarrett	PIT	WR
+19191	Joey Hobert		?
+18549	Josh Ali		?
+17501	Dez Fitzpatrick	LAC	WR
+16410	Equanimeous St. Brown		?
+19412	Luke Floriea	CLE	WR
+16762	Darius Slayton	MIN	WR
+19390	Isaiah Neyor	GB	WR
+16118	Keelan Cole	LV	WR
+18179	Deven Thompkins	LV	WR
+17712	Brandon Smith	PIT	WR
+17374	Rashod Bateman	BAL	WR
+19187	Roc Taylor	CAR	WR
+18178	Devon Allen	PHI	WR
+16024	Isaiah McKenzie	MIA	WR
+14710	Martavis Bryant		?
+19556	Brenen Thompson	LAC	WR
+17807	Kristian Wilkerson	ATL	WR
+19554	Chase Roberts	LV	WR
+19024	Ty James	MIN	WR
+16213	Deon Cain	BUF	WR
+16858	Penny Hart	ATL	WR
+18180	Michael Bandy	DEN	WR
+18528	Brandon Johnson	PIT	WR
+16854	Keelan Doss		?
+15097	Tyler Lockett	LV	WR
+19850	Montorie Foster Jr.	SEA	WR
+16493	Cam Sims	CAR	WR
+18631	Jermaine Burton		?
+16216	Trey Quinn	DET	WR
+18685	Jha'Quan Jackson	TB	WR
+16842	Steven Sims	ARI	WR
+16390	Ray-Ray McCloud	CHI	WR
+15852	John Ross	PHI	WR
+17338	Kendall Hinton	DEN	WR
+19582	Vinny Anthony II	ATL	WR
+18652	Zakhari Franklin	LV	WR
+18511	Jacob Copeland	PIT	WR
+19579	Kobe Prentice	NYG	WR
+17378	Terrace Marshall Jr.	MIA	WR
+17257	Tyrie Cleveland	IND	WR
+18173	Tom Kennedy	DET	WR
+16524	Byron Pringle	WAS	WR
+16886	Antoine Wesley	LV	WR
+19558	Dane Key	DEN	WR
+15851	Mike Williams		?
+19775	Emmanuel Henderson Jr.	SEA	WR
+15669	Mike Thomas	BAL	WR
+17312	Isaiah Zuber	LV	WR
+16535	KhaDarel Hodge	SF	WR
+16509	Brandon Powell		?
+16205	Anthony Miller	BAL	WR
+19542	Nic Anderson		?
+17263	Easop Winston Jr.	NYJ	WR
+18473	Colton Dowell	PIT	WR
+16994	Gabriel Davis	BUF	WR
+16918	Malik Turner	SF	WR
+19192	Julian Fleming	GB	WR
+16740	Hunter Renfrow	CAR	WR
+18650	Dominic Lovett	DET	WR
+17674	Tim Jones	JAX	WR
+19549	Eric McAlister		?
+19138	Nick Nash	WAS	WR
+17382	Ihmir Smith-Marsette	BAL	WR
+16778	Juwann Winfree	HOU	WR
+17797	Cade Johnson	SEA	WR
+17756	Austin Trammell	JAX	WR
+16876	Trinity Benson	CLE	WR
+14212	Cole Beasley	NYG	WR
+18435	Puka Nacua	LAR	WR
+17586	Shi Smith	KC	WR
+18270	Jalen Wayne	GB	WR
+16848	Cody Thompson	TB	WR
+14312	DeAndre Hopkins	BAL	WR
+14363	Marquise Goodwin		?
+16124	Kendrick Bourne	ARI	WR
+18466	Antoine Green	DET	WR
+15103	Jamison Crowder		?
+19578	Malik Rutherford	ATL	WR
+18102	Michael Woods II	DEN	WR
+19585	Ja'Mori Maclin	BUF	WR
+19180	Samuel Brown		?
+17627	Ben Skowronek	PIT	WR
+19186	Kyren Lacy		?
+18823	Casey Washington	CAR	WR
+17634	Dax Milne		?
+19835	Cameron Dorner	TEN	WR
+16203	James Washington	ATL	WR
+18635	Ricky Pearsall	SF	WR
+17571	Frank Darby	SF	WR
+16618	Stanley Morgan	TEN	WR
+19543	Chris Brazzell II	CAR	WR
+16765	KeeSean Johnson	BUF	WR
+15853	JuJu Smith-Schuster		?
+19757	Kendrick Law	DET	WR
+18637	Johnny Wilson	PHI	WR
+19022	Mason Tipton	NO	WR
+17314	Jeff Smith	ARI	WR
+19416	Shedrick Jackson	ARI	WR
+16870	Lil'Jordan Humphrey	DEN	WR
+18262	Jalen Moreno-Cropper	NO	WR
+18209	DJ Turner	HOU	WR
+19173	Jaylin Noel	HOU	WR
+17384	Seth Williams	LV	WR
+15466	Michael Thomas		?
+17891	Alec Pierce	IND	WR
+19865	Max Hurleman	PIT	WR
+17221	Dezmon Patmon	CAR	WR
+16674	Diontae Johnson	CLE	WR
+18577	D.J. Montgomery	IND	WR
+19020	Ramel Keyton	TEN	WR
+15634	Tyreek Hill		?
+17669	Tarik Black	DET	WR
+15759	Alex Erickson	HOU	WR
+18655	Robert Lewis	MIN	WR
+16572	A.J. Brown	NE	WR
+16366	Daurice Fountain	DET	WR
+14704	Allen Robinson		?
+19175	Antwane Wells Jr.	ATL	WR
+18258	Tyler Scott	LAR	WR
+19074	Tyreik McAllister	LV	WR
+17387	Dyami Brown	WAS	WR
+18633	Ja'Lynn Polk	NO	WR
+15108	Chris Conley		?
+16598	Parris Campbell	DAL	WR
+18175	Jalen Virgil	BUF	WR
+18686	Bub Means	ARI	WR
+19573	Chris Hilton Jr.	GB	WR
+17033	Quintez Cephus	HOU	WR
+18568	Trishton Jackson	ARI	WR
+18069	Montrell Washington	HOU	WR
+17392	Anthony Schwartz	MIA	WR
 19611	Seydou Traore	MIA	TE
-19617	Ethan Conner	MIA	TE
-17306	Noah Togiai	PHI	TE
-18669	Brant Kuithe		?
-19204	Luke Lachey	GB	TE
-17041	Jared Pinkney	CHI	TE
-19409	Gee Scott Jr.	NYJ	TE
-17046	Devin Asiasi	TEN	TE
-18276	Tucker Kraft	GB	TE
-16335	Durham Smythe	BAL	TE
-17678	Miller Forristall	LAR	TE
-19853	Keleki Latu	BUF	TE
-19144	Elijah Arroyo	SEA	TE
-14706	Jordan Matthews		?
-19401	Joshua Simon	CAR	TE
-16999	Brycen Hopkins	LAR	TE
-18569	Stone Smartt	NO	TE
-16849	Tyree Jackson	WAS	TE
-16536	Mo Alie-Cox	IND	TE
-19599	Miles Kitselman	DET	TE
-18113	John FitzPatrick	KC	TE
-16585	Kaden Smith	WAS	TE
-18666	Tanner McLachlan	SF	TE
-19621	Caleb Fauria		?
-19198	Benjamin Yurosek	MIN	TE
-19090	Tucker Fisk	LAC	TE
-19450	Patrick Murtagh	NO	TE
-16965	J.P. Holtz	NO	TE
-16231	Hayden Hurst		?
-19396	Kole Taylor	CIN	TE
-16959	Jesper Horsted		?
-19605	Lake McRee	ARI	TE
-17642	Kenny Yeboah	ARI	TE
-17915	Cole Turner	MIA	TE
-18201	Peyton Hendershot		?
-17043	Albert Okwuegbunam	LV	TE
-17826	Sean McKeon	IND	TE
-19601	John Michael Gyllenborg	KC	TE
-18076	Teagan Quitoriano	ARI	TE
-19039	Jake Tonges	SF	TE
-18672	Marshel Martin IV		?
-16315	Jordan Akins	JAX	TE
-17939	Austin Allen	GB	TE
-19625	Jack Westover	NE	TE
-19376	Caleb Lohner	DEN	TE
-17753	Feleipe Franks	CAR	TE
-15244	C.J. Uzomah		?
-19402	Joel Wilson	TEN	TE
-16515	Anthony Firkser	DET	TE
-18273	Luke Musgrave	GB	TE
-18177	Tanner Conner	NE	TE
-18159	Andrew Ogletree	IND	TE
-15120	Tyler Kroft		?
-11901	Marcedes Lewis	DEN	TE
-18434	Davis Allen	LAR	TE
-15123	MyCole Pruitt		?
-18563	Rodney Williams	PIT	TE
-19608	RJ Maryland	PIT	TE
-16863	Donald Parham	PIT	TE
-18544	Giovanni Ricci	DET	TE
+19619	Matt Lauter	NO	TE
+19046	Brenden Bates	JAX	TE
 17049	Mitchell Wilcox	MIA	TE
 17490	Tre' McKitty	WAS	TE
-17941	Noah Gindorff	PIT	TE
-19203	Jalin Conyers	MIA	TE
-19600	Dae'Quan Wright	CLE	TE
-17040	Cole Kmet	CHI	TE
-19349	Gavin Bartholomew	MIN	TE
-17802	Shane Zylstra	NE	TE
-17418	Sammis Reyes	MIN	TE
-18284	Zack Kuntz	DAL	TE
-15118	Jesse James	LV	TE
-19609	Jack Velling	ATL	TE
-19597	Joe Royer	CLE	TE
-19618	Chamon Metayer	CAR	TE
-18663	Dallin Holker	NO	TE
-18755	Tip Reiman	ARI	TE
-19046	Brenden Bates	JAX	TE
-18281	Will Mallory	IND	TE
-18519	Christian Trahan	CIN	TE
-18532	Cole Fotheringham	NE	TE
+15123	MyCole Pruitt		?
 19610	Jeremiah Franklin	MIA	TE
-17913	Lucas Krull	DEN	TE
-19205	CJ Dippre	TB	TE
-17215	Tyler Davis	NE	TE
-17346	Dominique Dafney	CAR	TE
-16123	Ricky Seals-Jones	IND	TE
-16813	Tommy Sweeney		?
-14822	Logan Thomas	SF	TE
-16732	Zach Gentry	LV	TE
-19407	JJ Galbreath	IND	TE
-17050	Josiah Deguara	SF	TE
-17278	Lawrence Cager	WAS	TE
-18278	Josh Whyle	GB	TE
-17318	Darrell Daniels	DET	TE
-18174	Armani Rogers	BUF	TE
-19602	Lawson Luckie		?
-19206	Rivaldo Fairweather	CHI	TE
-17701	Hunter Kampmoyer	DEN	TE
-19147	Terrance Ferguson	LAR	TE
-18181	Sal Cannella	CLE	TE
-16892	Ross Dwelley	CAR	TE
-17696	Matt Bushman	KC	TE
-16583	Irv Smith Jr.	HOU	TE
-19188	Jackson Meeks	DET	TE
-17552	Zach Davidson	NYG	TE
-19614	Rohan Jones	LAR	TE
-17256	Stephen Sullivan	CAR	TE
+17418	Sammis Reyes	MIN	TE
 17127	Dalton Keene	HOU	TE
+17915	Cole Turner	MIA	TE
+17306	Noah Togiai	PHI	TE
+18656	Bryson Nesbit	MIN	TE
+14822	Logan Thomas	SF	TE
+19597	Joe Royer	CLE	TE
+17642	Kenny Yeboah	ARI	TE
+16732	Zach Gentry	LV	TE
+16123	Ricky Seals-Jones	IND	TE
+15126	Blake Bell		?
+16515	Anthony Firkser	DET	TE
+18667	Trey Knox	MIN	TE
+18434	Davis Allen	LAR	TE
+17215	Tyler Davis	NE	TE
+19349	Gavin Bartholomew	MIN	TE
+18273	Luke Musgrave	GB	TE
+18544	Giovanni Ricci	DET	TE
+16103	Taysom Hill	NO	TE
+18569	Stone Smartt	NO	TE
+19205	CJ Dippre	TB	TE
+18278	Josh Whyle	GB	TE
 17827	Chris Myarick	LV	TE
+19599	Miles Kitselman	DET	TE
+19039	Jake Tonges	SF	TE
 15710	Stephen Anderson	LAC	TE
 18576	Ben Sims	SEA	TE
-16593	Josh Oliver	MIN	TE
-17289	Jody Fortson		?
-16229	Troy Fumagalli	MIN	TE
-16881	Parker Hesse	DET	TE
-19606	Jaren Kanak	TEN	TE
-19202	Caden Prieskorn	CIN	TE
-19023	John Stephens Jr.	DAL	TE
-18656	Bryson Nesbit	MIN	TE
+19206	Rivaldo Fairweather	CHI	TE
+16863	Donald Parham	PIT	TE
+15889	Gerald Everett		?
+18181	Sal Cannella	CLE	TE
+17826	Sean McKeon	IND	TE
+11901	Marcedes Lewis	DEN	TE
+19605	Lake McRee	ARI	TE
+16536	Mo Alie-Cox	IND	TE
+17552	Zach Davidson	NYG	TE
+18755	Tip Reiman	ARI	TE
+19198	Benjamin Yurosek	MIN	TE
+18113	John FitzPatrick	KC	TE
+17050	Josiah Deguara	SF	TE
+19407	JJ Galbreath	IND	TE
+17041	Jared Pinkney	CHI	TE
+18159	Andrew Ogletree	IND	TE
+19409	Gee Scott Jr.	NYJ	TE
+19853	Keleki Latu	BUF	TE
+17278	Lawrence Cager	WAS	TE
+16332	Will Dissly	LAC	TE
+17256	Stephen Sullivan	CAR	TE
+16849	Tyree Jackson	WAS	TE
+16231	Hayden Hurst		?
+16713	Trevon Wesco	LV	TE
+18519	Christian Trahan	CIN	TE
 16900	Tanner Hudson	CIN	TE
-17528	Jacob Harris	TB	TE
-18667	Trey Knox	MIN	TE
-16138	Eric Tomlinson	LAC	TE
-19592	Michael Trigg	DAL	TE
+16585	Kaden Smith	WAS	TE
+16583	Irv Smith Jr.	HOU	TE
+14706	Jordan Matthews		?
+16229	Troy Fumagalli	MIN	TE
+19601	John Michael Gyllenborg	KC	TE
+17678	Miller Forristall	LAR	TE
+18542	Julian Hill	NE	TE
+19600	Dae'Quan Wright	CLE	TE
+17346	Dominique Dafney	CAR	TE
+18563	Rodney Williams	PIT	TE
+16959	Jesper Horsted		?
+17701	Hunter Kampmoyer	DEN	TE
+19602	Lawson Luckie		?
+19090	Tucker Fisk	LAC	TE
+17318	Darrell Daniels	DET	TE
+17802	Shane Zylstra	NE	TE
+16335	Durham Smythe	BAL	TE
+19617	Ethan Conner	MIA	TE
+18532	Cole Fotheringham	NE	TE
+19608	RJ Maryland	PIT	TE
+19450	Patrick Murtagh	NO	TE
+19614	Rohan Jones	LAR	TE
+18201	Peyton Hendershot		?
+19376	Caleb Lohner	DEN	TE
+16965	J.P. Holtz	NO	TE
+17913	Lucas Krull	DEN	TE
+17696	Matt Bushman	KC	TE
 16144	Jacob Hollister		?
+19147	Terrance Ferguson	LAR	TE
+19595	Marlin Klein	HOU	TE
+19592	Michael Trigg	DAL	TE
+19625	Jack Westover	NE	TE
+19204	Luke Lachey	GB	TE
+17043	Albert Okwuegbunam	LV	TE
+19023	John Stephens Jr.	DAL	TE
+17040	Cole Kmet	CHI	TE
+19609	Jack Velling	ATL	TE
+15120	Tyler Kroft		?
+19616	Amari Niblack		?
+19618	Chamon Metayer	CAR	TE
+16315	Jordan Akins	JAX	TE
+18174	Armani Rogers	BUF	TE
+18669	Brant Kuithe		?
+18281	Will Mallory	IND	TE
+17397	Jake Ferguson	DAL	TE
+16138	Eric Tomlinson	LAC	TE
+18284	Zack Kuntz	DAL	TE
+18665	Jaheim Bell	PIT	TE
+19401	Joshua Simon	CAR	TE
+19148	Moliki Matavao	NO	TE
+18556	David Wells	TB	TE
+17753	Feleipe Franks	CAR	TE
+16593	Josh Oliver	MIN	TE
+15244	C.J. Uzomah		?
+19402	Joel Wilson	TEN	TE
+19202	Caden Prieskorn	CIN	TE
+18668	Jared Wiley	KC	TE
+19620	Luke Hasz		?
+18666	Tanner McLachlan	SF	TE
+19621	Caleb Fauria		?
+18177	Tanner Conner	NE	TE
+19144	Elijah Arroyo	SEA	TE
+18672	Marshel Martin IV		?
+15118	Jesse James	LV	TE
+17289	Jody Fortson		?
+17528	Jacob Harris	TB	TE
+16881	Parker Hesse	DET	TE
+16999	Brycen Hopkins	LAR	TE
+19203	Jalin Conyers	MIA	TE
+18076	Teagan Quitoriano	ARI	TE
+18663	Dallin Holker	NO	TE
+18276	Tucker Kraft	GB	TE
+16892	Ross Dwelley	CAR	TE
+19396	Kole Taylor	CIN	TE
+17941	Noah Gindorff	PIT	TE
+19188	Jackson Meeks	DET	TE
 15322	Geoff Swaim		?
-16517	Greg Joseph	LV	K
-19389	Maddux Trujillo	BUF	K
-18183	James McCourt	LV	K
-18047	Cade York	NYJ	K
+19606	Jaren Kanak	TEN	TE
+16413	Jordan Thomas	ATL	TE
+17939	Austin Allen	GB	TE
+16813	Tommy Sweeney		?
+17046	Devin Asiasi	TEN	TE
+18671	Erick All	CIN	TE
+18192	Lucas Havrisik	GB	K
+16502	Brett Maher		?
+14078	Randy Bullock		?
 19209	Ben Sauls	NYG	K
-19408	Lenny Krieg	GB	K
-17344	Tristan Vizcaino	DAL	K
+16522	Matt McCrane	DET	K
+16517	Greg Joseph	LV	K
+14463	Dustin Hopkins		?
+16705	Mitch Wishnowsky	NE	K
+14088	Greg Zuerlein		?
+18841	Joshua Karty	LAR	K
+18185	Ramiz Ahmed	WAS	K
+19622	Will Ferrin	NYJ	K
+18456	Anders Carlson	NYJ	K
+18696	John Parker Romo	ATL	K
 12503	Matt Prater	BUF	K
-16903	Matthew Wright	TEN	K
-12385	Nick Folk		?
-18508	Christopher Dunn	LAR	K
 18673	Harrison Mevis	BAL	K
 18509	Tanner Brown	NO	K
-17267	Rodrigo Blankenship		?
-17415	Matt Ammendola		?
-18696	John Parker Romo	ATL	K
+18183	James McCourt	LV	K
+18468	Ethan Evans	LAR	K
+18508	Christopher Dunn	LAR	K
 16875	Elliott Fry	DEN	K
-14078	Randy Bullock		?
-16106	Younghoe Koo	NYG	K
-16071	Zane Gonzalez		?
-18192	Lucas Havrisik	GB	K
-19622	Will Ferrin	NYJ	K
-18185	Ramiz Ahmed	WAS	K
-16522	Matt McCrane	DET	K
-16761	Austin Seibert		?
-16705	Mitch Wishnowsky	NE	K
-18456	Anders Carlson	NYJ	K
 16531	Michael Badgley	PIT	K
-18841	Joshua Karty	LAR	K
-13142	Graham Gano	NYG	K
-14463	Dustin Hopkins		?
+17415	Matt Ammendola		?
+17267	Rodrigo Blankenship		?
+19043	Brayden Narveson	TEN	K
+16761	Austin Seibert		?
+18537	Blake Grupe	LAR	K
 19826	Mason Shipley	NO	K
 19208	Caden Davis	BUF	K
 19076	Jude McAtamney	NYG	K
-19043	Brayden Narveson	TEN	K
-16502	Brett Maher		?
-18468	Ethan Evans	LAR	K
-14088	Greg Zuerlein		?
+12385	Nick Folk		?
+16071	Zane Gonzalez		?
+19408	Lenny Krieg	GB	K
+18047	Cade York	NYJ	K
+16903	Matthew Wright	TEN	K
 18184	Caleb Shudak	TEN	K
-18537	Blake Grupe	LAR	K
+13142	Graham Gano	NYG	K
+19389	Maddux Trujillo	BUF	K
+16106	Younghoe Koo	NYG	K
+17344	Tristan Vizcaino	DAL	K
 17347	Trevor Lawrence	JAX	QB
 15439	Dak Prescott	DAL	QB
-17858	Zach Charbonnet	SEA	RB
 16718	Tony Pollard	TEN	RB
 17366	Javonte Williams	DAL	RB
 19131	Pat Bryant	DEN	WR
@@ -1224,5 +1223,6 @@
 19532	Carnell Tate	TEN	WR
 16736	Matt Gay	LV	K
 19415	Andre Szmyt	CLE	K
-59	Buffalo Bills	BUF	Defense/Sp Team
 144	New York Jets	NYJ	Defense/Sp Team
+18530	Emanuel Wilson	SEA	RB
+129	New Orleans Saints	NO	Defense/Sp Team
