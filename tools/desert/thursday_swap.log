@@ -28,3 +28,10 @@
 12/17/2026, 11:00:00 AM  fast path: 1 shot(s) · first left 1 ms after the bell → "success: Added Pat Bryant WR DEN Dropped DeVonta Smith WR PHI "
 12/17/2026, 11:00:00 AM  DONE (fast): added Pat Bryant, dropped DeVonta Smith — saved 99 ms after the bell
 12/17/2026, 11:00:02 AM  already have Pat Bryant
+12/25/2026, 2:11:14 PM  --- DRY RUN · Elic Ayomanor for Carnell Tate
+12/25/2026, 2:11:16 PM  OK   Elic Ayomanor (free agent, id 19127) for Carnell Tate (drop button found) · adds open now: true ()
+12/25/2026, 2:11:16 PM  fast path ready: roster of 14 · ADDS 17347;15439;16718;17366;18530;19131;19126;17020;17376;16736;19415;144;129;19127; · DROPS 19532; · fields LID,UID,FWK,TID,ADDS,DROPS,DROP,AJAX
+12/25/2026, 2:11:17 PM  server clock: this Mac is -90 ms ahead of rtsports · round trip 33 ms (32 samples)
+12/25/2026, 2:11:22 PM  --- ARMED for 12/17/2026, 11:00:00 AM · Elic Ayomanor for Carnell Tate
+12/25/2026, 2:11:24 PM  started too close to the bell for the fast path — using the page flow
+12/25/2026, 2:11:27 PM  DONE: added Elic Ayomanor, dropped Carnell Tate

@@ -31,7 +31,7 @@ const OUT = process.env.OUT || __dirname;
 const LEAD_MS = Number(process.env.LEAD_MS || 40);   // first shot leaves this long after the server's bell
 
 const SWAPS = [
-  [19131, 'Pat Bryant', 17371, 'DeVonta Smith'],
+  [19127, 'Elic Ayomanor', 19532, 'Carnell Tate'],
 ];
 
 const LOG = path.join(OUT, 'thursday_swap.log');
