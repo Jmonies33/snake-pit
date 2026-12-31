@@ -35,3 +35,14 @@
 12/25/2026, 2:11:22 PM  --- ARMED for 12/17/2026, 11:00:00 AM · Elic Ayomanor for Carnell Tate
 12/25/2026, 2:11:24 PM  started too close to the bell for the fast path — using the page flow
 12/25/2026, 2:11:27 PM  DONE: added Elic Ayomanor, dropped Carnell Tate
+12/30/2026, 8:44:13 PM  --- DRY RUN · Zach Charbonnet for Emanuel Wilson | Jonah Coleman for Emanuel Wilson
+12/30/2026, 8:44:15 PM  OK   Zach Charbonnet (free agent, id 17858) for Emanuel Wilson (drop button found) · adds open now: false (You may not begin freely acquiring players for this fantasy week until Thu Dec 31 11:00am CT.)
+12/30/2026, 8:44:15 PM  WAIT Jonah Coleman [not in the free-agent list yet — will keep checking after the bell] for Emanuel Wilson (drop button found) · adds open now: false (You may not begin freely acquiring players for this fantasy week until Thu Dec 31 11:00am CT.)
+12/30/2026, 8:44:15 PM  fast path ready: roster of 14 · ADDS 17347;15439;16718;17366;19127;19131;18256;19126;17020;16736;19415;144;129;17858; · DROPS 18530; · fields LID,UID,FWK,TID,ADDS,DROPS,DROP,AJAX
+12/30/2026, 8:44:16 PM  server clock: this Mac is -76 ms ahead of rtsports · round trip 31 ms (20 samples)
+12/30/2026, 8:44:17 PM  --- ARMED for 12/31/2026, 11:00:00 AM · Zach Charbonnet for Emanuel Wilson | Jonah Coleman for Emanuel Wilson
+12/30/2026, 9:56:01 PM  --- DRY RUN · Zach Charbonnet for Emanuel Wilson | Jonah Coleman for Emanuel Wilson
+12/30/2026, 9:56:02 PM  OK   Zach Charbonnet (free agent, id 17858) for Emanuel Wilson (drop button found) · adds open now: false (You may not begin freely acquiring players for this fantasy week until Thu Dec 31 11:00am CT.)
+12/30/2026, 9:56:02 PM  WAIT Jonah Coleman [not in the free-agent list yet — will keep checking after the bell] for Emanuel Wilson (drop button found) · adds open now: false (You may not begin freely acquiring players for this fantasy week until Thu Dec 31 11:00am CT.)
+12/30/2026, 9:56:02 PM  fast path ready: roster of 14 · ADDS 17347;15439;16718;17366;19127;19131;18256;19126;17020;16736;19415;144;129;17858; · DROPS 18530; · fields LID,UID,FWK,TID,ADDS,DROPS,DROP,AJAX
+12/30/2026, 9:56:04 PM  server clock: this Mac is -33 ms ahead of rtsports · round trip 34 ms (26 samples)
