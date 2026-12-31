@@ -46,3 +46,8 @@
 12/30/2026, 9:56:02 PM  WAIT Jonah Coleman [not in the free-agent list yet — will keep checking after the bell] for Emanuel Wilson (drop button found) · adds open now: false (You may not begin freely acquiring players for this fantasy week until Thu Dec 31 11:00am CT.)
 12/30/2026, 9:56:02 PM  fast path ready: roster of 14 · ADDS 17347;15439;16718;17366;19127;19131;18256;19126;17020;16736;19415;144;129;17858; · DROPS 18530; · fields LID,UID,FWK,TID,ADDS,DROPS,DROP,AJAX
 12/30/2026, 9:56:04 PM  server clock: this Mac is -33 ms ahead of rtsports · round trip 34 ms (26 samples)
+12/31/2026, 10:45:59 AM  --- DRY RUN · Zach Charbonnet for Emanuel Wilson | Jonah Coleman for Emanuel Wilson
+12/31/2026, 10:46:01 AM  OK   Zach Charbonnet (free agent, id 17858) for Emanuel Wilson (drop button found) · adds open now: false (You may not begin freely acquiring players for this fantasy week until Thu Dec 31 11:00am CT.)
+12/31/2026, 10:46:01 AM  OK   Jonah Coleman (free agent, id 19498) for Emanuel Wilson (drop button found) · adds open now: false (You may not begin freely acquiring players for this fantasy week until Thu Dec 31 11:00am CT.)
+12/31/2026, 10:46:01 AM  fast path ready: roster of 14 · ADDS 17347;15439;16718;17366;19131;18256;19126;17020;19141;16736;19415;59;144;17858; · DROPS 18530; · fields LID,UID,FWK,TID,ADDS,DROPS,DROP,AJAX
+12/31/2026, 10:46:03 AM  server clock: this Mac is -56 ms ahead of rtsports · round trip 31 ms (25 samples)
