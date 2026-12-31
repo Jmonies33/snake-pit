@@ -39,14 +39,14 @@ AVG ROSTER
 12.9
 Players per team
 AVG PROJ
-169.69
+167.91
 Starting lineup
 Bitch Mittens
 Mat Karr 0-0
 Capsule
 Email
 Trade
-197.02
+196.96
 PROJ LINEUP
 14
 STARTERS
@@ -66,7 +66,7 @@ Caleb Williams
 CHI
 Bye 10
 DET
-	Starter	-	Sun 3:25pm CT	28.55
+	Starter	-	Sun 3:25pm CT	28.49
 
 RB
 Blake Corum
@@ -156,7 +156,7 @@ David Garvey 0-0
 Capsule
 Email
 Trade
-175.33
+175.42
 PROJ LINEUP
 14
 STARTERS
@@ -197,7 +197,7 @@ Christian McCaffrey
 SF
 Bye 8
 PHI
-	Starter	-	Sun 3:25pm CT	20.66
+	Starter	-	Sun 3:25pm CT	20.72
 
 WR
 Stefon Diggs
@@ -218,7 +218,7 @@ Jameson Williams
 DET
 Bye 6
 @CHI
-	Starter	-	Sun 3:25pm CT	13.50
+	Starter	-	Sun 3:25pm CT	13.51
 
 TE
 Tommy Tremble
@@ -239,7 +239,7 @@ Tyler Bass
 BUF
 Bye 7
 @MIA
-	Starter	-	Sun 12:00pm CT	8.74
+	Starter	-	Sun 12:00pm CT	8.76
 
 K
 Jason Myers
@@ -265,7 +265,7 @@ Can't stanzus
 Andy Midkiff 0-0
 Capsule
 Trade
-195.98
+200.74
 PROJ LINEUP
 14
 STARTERS
@@ -295,18 +295,18 @@ MIN
 	Starter	-	Sun 12:00pm CT	11.92
 
 RB
-Jonah Coleman
-DEN
-Bye 10
-@NE
-	Starter	-	Sun 7:20pm CT	15.02
-
-RB
 Josh Jacobs
 GB
 Bye 11
 HOU
 	Starter	-	Mon 7:15pm CT	15.20
+
+RB
+Bijan Robinson
+ATL
+Bye 11
+NO
+	Starter	P	Sun 12:00pm CT	20.02
 
 WR
 Malik Nabers
@@ -320,7 +320,7 @@ DeVonta Smith
 PHI
 Bye 10
 @SF
-	Starter	Q	Sun 3:25pm CT	14.53
+	Starter	Q	Sun 3:25pm CT	14.34
 
 WR
 Parker Washington
@@ -334,7 +334,7 @@ Brock Bowers
 LV
 Bye 13
 @ARI
-	Starter	-	Sun 3:05pm CT	21.22
+	Starter	-	Sun 3:05pm CT	21.17
 
 TE
 Kyle Pitts
@@ -374,7 +374,7 @@ Ceedeez Nutz
 Dylan 0-0
 Capsule
 Trade
-184.93
+184.88
 PROJ LINEUP
 14
 STARTERS
@@ -387,7 +387,7 @@ Brock Purdy
 SF
 Bye 8
 PHI
-	Starter	-	Sun 3:25pm CT	32.93
+	Starter	-	Sun 3:25pm CT	32.88
 
 QB
 Bryce Young
@@ -484,11 +484,11 @@ jason twede 0-0
 Capsule
 Email
 Trade
-192.74
+180.18
 PROJ LINEUP
-14
+13
 STARTERS
-0
+1
 BENCH
 PLAYER	STATUS	INJ	GAME	PROJ
 
@@ -548,13 +548,6 @@ Bye 11
 HOU
 	Starter	-	Mon 7:15pm CT	14.44
 
-WR
-Garrett Wilson
-NYJ
-Bye 13
-MIN
-	Starter	-	Sun 12:00pm CT	12.56
-
 TE
 George Kittle
 SF
@@ -589,6 +582,13 @@ MIN
 Bye 6
 @NYJ
 	Starter	-	Sun 12:00pm CT	6.75
+
+WR
+Drake London
+ATL
+Bye 11
+NO
+	Bench	Q	Sun 12:00pm CT	14.77
 DUKES OF EARL
 Earl The Duke Williams 0-0
 Capsule
@@ -943,11 +943,11 @@ Add/Drop
 Capsule
 Email
 Trade
-197.03
+183.52
 PROJ LINEUP
-14
+12
 STARTERS
-0
+2
 BENCH
 PLAYER	STATUS	INJ	GAME	PROJ
 
@@ -987,13 +987,6 @@ Bye 11
 	Starter	Q	Sun 12:00pm CT	8.44
 
 WR
-Elic Ayomanor
-TEN
-Bye 9
-PIT
-	Starter	-	Sun 12:00pm CT	7.30
-
-WR
 Pat Bryant
 DEN
 Bye 10
@@ -1012,7 +1005,7 @@ Matthew Golden
 GB
 Bye 11
 HOU
-	Starter	-	Mon 7:15pm CT	14.23
+	Starter	-	Mon 7:15pm CT	14.22
 
 WR
 Justin Jefferson
@@ -1042,12 +1035,19 @@ Bye 13
 MIN
 	Starter	-	Sun 12:00pm CT	5.42
 
+TE
+Colston Loveland
+CHI
+Bye 10
+DET
+	Bench	-	Sun 3:25pm CT	12.45
+
 D/ST
-New Orleans Saints
-NO
-Bye 8
-@ATL
-	Starter	-	Sun 12:00pm CT	6.20
+Buffalo Bills
+BUF
+Bye 7
+@MIA
+	Bench	-	Sun 12:00pm CT	6.05
 TEAM NATRON
 jon karr 0-0
 Capsule

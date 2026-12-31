@@ -18,7 +18,7 @@
 "team": "CHI",
 "bye": 10,
 "inj": "",
-"wk1": 28.55
+"wk1": 28.49
 },
 {
 "pos": "RB",
@@ -160,7 +160,7 @@
 "team": "SF",
 "bye": 8,
 "inj": "",
-"wk1": 20.66
+"wk1": 20.72
 },
 {
 "pos": "WR",
@@ -184,7 +184,7 @@
 "team": "DET",
 "bye": 6,
 "inj": "",
-"wk1": 13.5
+"wk1": 13.51
 },
 {
 "pos": "TE",
@@ -208,7 +208,7 @@
 "team": "BUF",
 "bye": 7,
 "inj": "",
-"wk1": 8.74
+"wk1": 8.76
 },
 {
 "pos": "K",
@@ -266,19 +266,19 @@
 },
 {
 "pos": "RB",
-"name": "Jonah Coleman",
-"team": "DEN",
-"bye": 10,
-"inj": "",
-"wk1": 15.02
-},
-{
-"pos": "RB",
 "name": "Josh Jacobs",
 "team": "GB",
 "bye": 11,
 "inj": "",
 "wk1": 15.2
+},
+{
+"pos": "RB",
+"name": "Bijan Robinson",
+"team": "ATL",
+"bye": 11,
+"inj": "P",
+"wk1": 20.02
 },
 {
 "pos": "WR",
@@ -294,7 +294,7 @@
 "team": "PHI",
 "bye": 10,
 "inj": "Q",
-"wk1": 14.53
+"wk1": 14.34
 },
 {
 "pos": "WR",
@@ -310,7 +310,7 @@
 "team": "LV",
 "bye": 13,
 "inj": "",
-"wk1": 21.22
+"wk1": 21.17
 },
 {
 "pos": "TE",
@@ -364,7 +364,7 @@
 "team": "SF",
 "bye": 8,
 "inj": "",
-"wk1": 32.93
+"wk1": 32.88
 },
 {
 "pos": "QB",
@@ -541,14 +541,6 @@
 "wk1": 14.44
 },
 {
-"pos": "WR",
-"name": "Garrett Wilson",
-"team": "NYJ",
-"bye": 13,
-"inj": "",
-"wk1": 12.56
-},
-{
 "pos": "TE",
 "name": "George Kittle",
 "team": "SF",
@@ -587,6 +579,14 @@
 "bye": 6,
 "inj": "",
 "wk1": 6.75
+},
+{
+"pos": "WR",
+"name": "Drake London",
+"team": "ATL",
+"bye": 11,
+"inj": "Q",
+"wk1": 14.77
 }
 ]
 },
@@ -998,14 +998,6 @@
 },
 {
 "pos": "WR",
-"name": "Elic Ayomanor",
-"team": "TEN",
-"bye": 9,
-"inj": "",
-"wk1": 7.3
-},
-{
-"pos": "WR",
 "name": "Pat Bryant",
 "team": "DEN",
 "bye": 10,
@@ -1026,7 +1018,7 @@
 "team": "GB",
 "bye": 11,
 "inj": "",
-"wk1": 14.23
+"wk1": 14.22
 },
 {
 "pos": "WR",
@@ -1061,12 +1053,20 @@
 "wk1": 5.42
 },
 {
-"pos": "DST",
-"name": "New Orleans Saints",
-"team": "NO",
-"bye": 8,
+"pos": "TE",
+"name": "Colston Loveland",
+"team": "CHI",
+"bye": 10,
 "inj": "",
-"wk1": 6.2
+"wk1": 12.45
+},
+{
+"pos": "DST",
+"name": "Buffalo Bills",
+"team": "BUF",
+"bye": 7,
+"inj": "",
+"wk1": 6.05
 }
 ]
 },
